@@ -197,76 +197,76 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // ─────────────────────────────────────────────────────────
-    // CONTACT FORM VALIDATION
+    // CONTACT FORM — VALIDATE + SUBMIT TO API
     // ─────────────────────────────────────────────────────────
     const contactForm = document.querySelector('.contact-form');
 
     if (contactForm) {
-        contactForm.addEventListener('submit', function(e) {
+        contactForm.addEventListener('submit', async function(e) {
             e.preventDefault();
 
             const name = this.querySelector('input[name="name"]');
             const email = this.querySelector('input[name="email"]');
             const phone = this.querySelector('input[name="phone"]');
+            const interest = this.querySelector('select[name="interest"]');
             const message = this.querySelector('textarea[name="message"]');
+
+            const existingMsg = this.querySelector('.form-success') || this.querySelector('.form-error');
+            if (existingMsg) existingMsg.remove();
 
             let errors = [];
 
-            if (!name.value.trim()) {
-                errors.push('name');
-                name.style.borderColor = '#ff4444';
-            } else {
-                name.style.borderColor = 'rgba(255,255,255,0.1)';
+            [name, email, phone, message].forEach(f => f.style.borderColor = 'rgba(255,255,255,0.1)');
+
+            if (!name.value.trim()) { errors.push('name'); name.style.borderColor = '#ff4444'; }
+            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value)) { errors.push('email'); email.style.borderColor = '#ff4444'; }
+            if (!/^[0-9]{10}$/.test(phone.value.replace(/\D/g, ''))) { errors.push('phone'); phone.style.borderColor = '#ff4444'; }
+            if (!message.value.trim() || message.value.length < 10) { errors.push('message'); message.style.borderColor = '#ff4444'; }
+
+            if (errors.length > 0) {
+                const errDiv = document.createElement('div');
+                errDiv.className = 'form-error';
+                errDiv.innerHTML = '<p>Please fill in all fields correctly.</p>';
+                errDiv.style.cssText = 'background: #5f1a1a; color: #fff; padding: 1rem; border-radius: 4px; margin-top: 1rem; text-align: center;';
+                this.appendChild(errDiv);
+                setTimeout(() => errDiv.remove(), 3000);
+                return;
             }
 
-            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-            if (!emailRegex.test(email.value)) {
-                errors.push('email');
-                email.style.borderColor = '#ff4444';
-            } else {
-                email.style.borderColor = 'rgba(255,255,255,0.1)';
-            }
+            const btn = this.querySelector('button[type="submit"]');
+            const orig = btn.textContent;
+            btn.textContent = 'Sending...';
+            btn.disabled = true;
 
-            const phoneRegex = /^[0-9]{10}$/;
-            if (!phoneRegex.test(phone.value.replace(/\D/g, ''))) {
-                errors.push('phone');
-                phone.style.borderColor = '#ff4444';
-            } else {
-                phone.style.borderColor = 'rgba(255,255,255,0.1)';
-            }
-
-            if (!message.value.trim() || message.value.length < 10) {
-                errors.push('message');
-                message.style.borderColor = '#ff4444';
-            } else {
-                message.style.borderColor = 'rgba(255,255,255,0.1)';
-            }
-
-            if (errors.length === 0) {
-                const successMsg = document.createElement('div');
-                successMsg.className = 'form-success';
-                successMsg.innerHTML = '<p>Thank you! Your message has been sent successfully. We\'ll get back to you within 24 hours.</p>';
-                successMsg.style.cssText = 'background: #1a5f2a; color: #fff; padding: 1rem; border-radius: 4px; margin-top: 1rem; text-align: center;';
-
-                this.reset();
-                this.appendChild(successMsg);
-
-                setTimeout(() => {
-                    successMsg.remove();
-                }, 5000);
-            } else {
-                const errorMsg = document.createElement('div');
-                errorMsg.className = 'form-error';
-                errorMsg.innerHTML = '<p>Please fill in all fields correctly.</p>';
-                errorMsg.style.cssText = 'background: #5f1a1a; color: #fff; padding: 1rem; border-radius: 4px; margin-top: 1rem; text-align: center;';
-
-                const existingError = this.querySelector('.form-error');
-                if (existingError) existingError.remove();
-                this.appendChild(errorMsg);
-
-                setTimeout(() => {
-                    errorMsg.remove();
-                }, 3000);
+            try {
+                const res = await fetch('/api/contact', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        name: name.value,
+                        email: email.value,
+                        phone: phone.value,
+                        interest: interest ? interest.value : null,
+                        message: message.value
+                    })
+                });
+                const data = await res.json();
+                if (data.success) {
+                    this.reset();
+                    const successDiv = document.createElement('div');
+                    successDiv.className = 'form-success';
+                    successDiv.innerHTML = `<p>${data.message}</p>`;
+                    successDiv.style.cssText = 'background: #1a5f2a; color: #fff; padding: 1rem; border-radius: 4px; margin-top: 1rem; text-align: center;';
+                    this.appendChild(successDiv);
+                    setTimeout(() => successDiv.remove(), 5000);
+                } else {
+                    alert(data.message);
+                }
+            } catch (err) {
+                alert('Connection error. Please try again.');
+            } finally {
+                btn.textContent = orig;
+                btn.disabled = false;
             }
         });
     }

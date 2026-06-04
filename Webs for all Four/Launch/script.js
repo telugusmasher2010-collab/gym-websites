@@ -116,7 +116,6 @@ document.addEventListener('DOMContentLoaded', () => {
   // 0. REMOVE PAGE LOADER (CRITICAL FIX)
   const loader = document.querySelector('.page-loader');
   if (loader) {
-    // Smooth fade out of loader
     gsap.to(loader, {
       opacity: 0,
       duration: 0.5,
@@ -127,177 +126,97 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Initialize ScrollTrigger
   gsap.registerPlugin(ScrollTrigger);
 
-  // 1. Hero Section Entrance (Cinematic)
   const tl = gsap.timeline();
-  tl.from('.hero-content h1', { 
-    y: 50, 
-    opacity: 0, 
-    duration: 1, 
-    ease: 'power4.out' 
-  })
-  .from('.hero-content p', { 
-    y: 30, 
-    opacity: 0, 
-    duration: 0.8, 
-    ease: 'power3.out' 
-  }, '-=0.5')
-  .from('.hero-buttons', { 
-    y: 20, 
-    opacity: 0, 
-    duration: 0.8, 
-    ease: 'power3.out' 
-  }, '-=0.5');
+  tl.from('.hero-content h1', { y: 50, opacity: 0, duration: 1, ease: 'power4.out' })
+    .from('.hero-content p', { y: 30, opacity: 0, duration: 0.8, ease: 'power3.out' }, '-=0.5')
+    .from('.hero-buttons', { y: 20, opacity: 0, duration: 0.8, ease: 'power3.out' }, '-=0.5');
 
-  // 2. Global Scroll Reveal for all ".scroll-reveal" elements
-  const revealElements = document.querySelectorAll('.scroll-reveal');
-  revealElements.forEach((el) => {
-    gsap.from(el, {
-      scrollTrigger: {
-        trigger: el,
-        start: 'top 85%',
-        toggleActions: 'play none none none'
-      },
-      y: 60,
-      opacity: 0,
-      duration: 1,
-      ease: 'power3.out'
-    });
+  document.querySelectorAll('.scroll-reveal').forEach((el) => {
+    gsap.from(el, { scrollTrigger: { trigger: el, start: 'top 85%', toggleActions: 'play none none none' }, y: 60, opacity: 0, duration: 1, ease: 'power3.out' });
   });
 
-  // 3. Floating Elements Parallax (Morph shapes)
-  gsap.to('.morph-shape', {
-    y: 'random(-50, 50)',
-    x: 'random(-50, 50)',
-    duration: 5,
-    repeat: -1,
-    yoyo: true,
-    ease: 'sine.inOut',
-    stagger: 0.5
+  gsap.to('.morph-shape', { y: 'random(-50, 50)', x: 'random(-50, 50)', duration: 5, repeat: -1, yoyo: true, ease: 'sine.inOut', stagger: 0.5 });
+
+  document.querySelectorAll('.stat-number').forEach(stat => {
+    gsap.to(stat, { scrollTrigger: { trigger: stat, start: 'top 90%', toggleActions: 'play none none none' }, innerText: parseInt(stat.getAttribute('data-target')), duration: 2, snap: { innerText: 1 }, ease: 'power2.out' });
   });
 
-  // 4. Stats Counter Animation
-  const stats = document.querySelectorAll('.stat-number');
-  stats.forEach(stat => {
-    const target = parseInt(stat.getAttribute('data-target'));
-    
-    gsap.to(stat, {
-      scrollTrigger: {
-        trigger: stat,
-        start: 'top 90%',
-        toggleActions: 'play none none none'
-      },
-      innerText: target,
-      duration: 2,
-      snap: { innerText: 1 },
-      ease: 'power2.out'
-    });
-  });
-
-  // 5. Pricing Section - Highlight Featured Card
-  gsap.from('.pricing-card.featured', {
-    scrollTrigger: {
-      trigger: '.pricing-cards-grid',
-      start: 'top 70%',
-    },
-    scale: 0.9,
-    opacity: 0,
-    duration: 0.8,
-    ease: 'back.out(1.7)'
-  });
+  gsap.from('.pricing-card.featured', { scrollTrigger: { trigger: '.pricing-cards-grid', start: 'top 70%' }, scale: 0.9, opacity: 0, duration: 0.8, ease: 'back.out(1.7)' });
 });
 
-// Fail-safe for loader (Force remove after 5 seconds if DOMContentLoaded fails)
 setTimeout(() => {
   const loader = document.querySelector('.page-loader');
   if (loader) loader.classList.add('hidden');
 }, 5000);
 
-/**
- * GSAP Storytelling Animations
- * Adding high-end cinematic reveals and smooth scrolling interactions
- */
+async function submitLeadForm(event, source) {
+  event.preventDefault();
+  const form = event.target;
+  const data = { source };
+  const fd = new FormData(form);
+  for (const [key, val] of fd.entries()) {
+    data[key] = val;
+  }
+  const btn = form.querySelector('button[type="submit"]');
+  const orig = btn.textContent;
+  btn.textContent = 'Sending...';
+  btn.disabled = true;
+  try {
+    const res = await fetch('/api/lead', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data)
+    });
+    const json = await res.json();
+    if (json.success) {
+      form.innerHTML = `<p style="color:#25d366;text-align:center;padding:20px;">${json.message}</p>`;
+    } else {
+      alert(json.message);
+    }
+  } catch { alert('Connection error. Please try again.'); }
+  finally { btn.textContent = orig; btn.disabled = false; }
+}
+
 document.addEventListener('DOMContentLoaded', () => {
-  // Initialize ScrollTrigger
-  gsap.registerPlugin(ScrollTrigger);
-
-  // 1. Hero Section Entrance (Cinematic)
-  const tl = gsap.timeline();
-  tl.from('.hero-content h1', { 
-    y: 50, 
-    opacity: 0, 
-    duration: 1, 
-    ease: 'power4.out' 
-  })
-  .from('.hero-content p', { 
-    y: 30, 
-    opacity: 0, 
-    duration: 0.8, 
-    ease: 'power3.out' 
-  }, '-=0.5')
-  .from('.hero-buttons', { 
-    y: 20, 
-    opacity: 0, 
-    duration: 0.8, 
-    ease: 'power3.out' 
-  }, '-=0.5');
-
-  // 2. Global Scroll Reveal for all ".scroll-reveal" elements
-  const revealElements = document.querySelectorAll('.scroll-reveal');
-  revealElements.forEach((el) => {
-    gsap.from(el, {
-      scrollTrigger: {
-        trigger: el,
-        start: 'top 85%',
-        toggleActions: 'play none none none'
-      },
-      y: 60,
-      opacity: 0,
-      duration: 1,
-      ease: 'power3.out'
+  const bookingForm = document.getElementById('main-booking-form');
+  if (bookingForm) {
+    bookingForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const data = { name: bookingForm.name.value, phone: bookingForm.phone.value, preferred_time: bookingForm.time ? bookingForm.time.value : '', plan: bookingForm.goal ? bookingForm.goal.value : '' };
+      const btn = bookingForm.querySelector('button[type="submit"]');
+      const orig = btn.textContent;
+      btn.textContent = 'Booking...';
+      btn.disabled = true;
+      try {
+        const res = await fetch('/api/booking', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+        const json = await res.json();
+        if (json.success) {
+          bookingForm.innerHTML = `<p style="color:#25d366;text-align:center;padding:20px;font-size:1.1rem;">${json.message}</p>`;
+        } else { alert(json.message); }
+      } catch { alert('Connection error.'); }
+      finally { btn.textContent = orig; btn.disabled = false; }
     });
-  });
+  }
 
-  // 3. Floating Elements Parallax (Morph shapes)
-  gsap.to('.morph-shape', {
-    y: 'random(-50, 50)',
-    x: 'random(-50, 50)',
-    duration: 5,
-    repeat: -1,
-    yoyo: true,
-    ease: 'sine.inOut',
-    stagger: 0.5
-  });
-
-  // 4. Stats Counter Animation
-  const stats = document.querySelectorAll('.stat-number');
-  stats.forEach(stat => {
-    const target = parseInt(stat.getAttribute('data-target'));
-    
-    gsap.to(stat, {
-      scrollTrigger: {
-        trigger: stat,
-        start: 'top 90%',
-        toggleActions: 'play none none none'
-      },
-      innerText: target,
-      duration: 2,
-      snap: { innerText: 1 },
-      ease: 'power2.out'
+  const contactForm = document.querySelector('.contact-form');
+  if (contactForm) {
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const data = { name: contactForm.name.value, phone: contactForm.phone.value, message: contactForm.message.value };
+      const btn = contactForm.querySelector('button[type="submit"]');
+      const orig = btn.textContent;
+      btn.textContent = 'Sending...';
+      btn.disabled = true;
+      try {
+        const res = await fetch('/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+        const json = await res.json();
+        if (json.success) {
+          contactForm.innerHTML = `<p style="color:#25d366;text-align:center;padding:20px;font-size:1.1rem;">${json.message}</p>`;
+        } else { alert(json.message); }
+      } catch { alert('Connection error.'); }
+      finally { btn.textContent = orig; btn.disabled = false; }
     });
-  });
-
-  // 5. Pricing Section - Highlight Featured Card
-  gsap.from('.pricing-card.featured', {
-    scrollTrigger: {
-      trigger: '.pricing-cards-grid',
-      start: 'top 70%',
-    },
-    scale: 0.9,
-    opacity: 0,
-    duration: 0.8,
-    ease: 'back.out(1.7)'
-  });
+  }
 });

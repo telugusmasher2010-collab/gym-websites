@@ -94,7 +94,7 @@ const gymConfig = {
 
     // IMAGE PATHS
     images: {
-        hero: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070",
+        hero: "./images/hero-bg.jpg",
         interior: "./images/gym-interior.jpg",
         equipment: "./images/gym-equipment.jpg",
         treadmill: "./images/gym-treadmill.jpg",
