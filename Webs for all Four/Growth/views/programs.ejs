@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head', { pageTitle: 'Programs', pageDesc: 'Discover our fitness programs' }) %>
+</head>
+<body>
+  <%- include('partials/nav') %>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content">
+      <h1>Our Programs</h1>
+      <p>Six ways to destroy your limits. Pick one.</p>
+    </div>
+  </section>
+
+  <!-- Programs -->
+  <% gym.programs.forEach(function(program, index) { %>
+  <section class="program-block<%= index % 2 !== 0 ? ' reverse' : '' %> reveal">
+    <div class="container">
+      <div class="program-block-inner">
+        <div class="program-block-image">
+          <i class="fas <%= program.icon %>"></i>
+        </div>
+        <div class="program-block-content">
+          <h3><%= program.title %></h3>
+          <p><%= program.desc %></p>
+          <ul class="program-block-features">
+            <% program.features.forEach(function(feature) { %>
+            <li><i class="fas fa-check"></i> <%= feature %></li>
+            <% }); %>
+          </ul>
+          <a href="/contact" class="btn btn-primary">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <% }); %>
+
+  <!-- CTA Section -->
+  <section class="cta-section section reveal">
+    <div class="container">
+      <h2>Not Sure Which Program?</h2>
+      <p>Talk to our team and we'll help you find the perfect fit for your fitness journey.</p>
+      <a href="/contact" class="btn btn-primary">Contact Us</a>
+      <a href="/pricing" class="btn btn-secondary">View Pricing</a>
+    </div>
+  </section>
+
+  <%- include('partials/footer') %>
+  <%- include('partials/scripts') %>
+</body>
+</html>

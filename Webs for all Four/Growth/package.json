@@ -1,0 +1,15 @@
+{
+  "name": "growth-gym",
+  "version": "1.0.0",
+  "description": "Growth Gym Website — Mid-high tier gym template",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ejs": "^3.1.9",
+    "better-sqlite3": "^11.0.0"
+  }
+}

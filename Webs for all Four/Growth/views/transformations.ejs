@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head', { pageTitle: 'Transformations', pageDesc: 'Real people, real results. See the incredible transformations achieved by Growth Gym members.' }) %>
+</head>
+<body>
+  <%- include('partials/nav') %>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content">
+      <h1>Transformations</h1>
+      <p>No photoshop. No shortcuts. Just sweat and consistency.</p>
+    </div>
+  </section>
+
+  <!-- TRANSFORMATIONS GRID -->
+  <section class="section" id="transformations">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Success Stories</span>
+        <h2 class="section-title">Incredible Journeys</h2>
+        <div class="section-divider"></div>
+        <p class="section-desc">Our members prove that with the right guidance and dedication, transformation is possible for everyone.</p>
+      </div>
+
+      <div class="transformations-grid">
+        <% gym.transformations.forEach(function(t) { %>
+          <div class="transformation-card reveal">
+            <div class="ba-slider">
+              <div class="ba-image before">
+                <span>Before</span>
+              </div>
+              <div class="ba-image after">
+                <span>After</span>
+              </div>
+              <div class="ba-handle"></div>
+            </div>
+            <div class="transformation-card-body">
+              <h3><%= t.name %></h3>
+              <div class="transformation-meta">
+                <span><i class="fas fa-calendar"></i> <%= t.duration %></span>
+                <% if (t.weightLost) { %>
+                  <span><i class="fas fa-arrow-down"></i> Lost <%= t.weightLost %></span>
+                <% } %>
+                <% if (t.muscleGain) { %>
+                  <span><i class="fas fa-arrow-up"></i> Gained <%= t.muscleGain %></span>
+                <% } %>
+              </div>
+              <p><%= t.story %></p>
+            </div>
+          </div>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <section class="section stats-bar">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <span class="stat-number" data-count="150" data-suffix="+">0</span>
+          <span class="stat-label">Transformations</span>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-number" data-count="500" data-suffix="+">0</span>
+          <span class="stat-label">Members</span>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-number" data-count="98" data-suffix="%">0</span>
+          <span class="stat-label">Satisfaction</span>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-number" data-count="8" data-suffix="+">0</span>
+          <span class="stat-label">Years</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="section cta-section">
+    <div class="container">
+      <h2 class="section-title">Your Transformation Starts Here</h2>
+      <p class="section-desc">Take the first step towards the body and confidence you deserve. We'll guide you every step of the way.</p>
+      <a href="/contact" class="btn btn-primary btn-lg">Start Today</a>
+      <a href="/pricing" class="btn btn-secondary btn-lg">View Plans</a>
+    </div>
+  </section>
+
+  <%- include('partials/footer') %>
+  <%- include('partials/scripts') %>
+</body>
+</html>

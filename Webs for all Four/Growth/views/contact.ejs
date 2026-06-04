@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head', { pageTitle: 'Contact', pageDesc: 'Get in touch with Growth Gym' }) %>
+</head>
+<body>
+  <%- include('partials/nav') %>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content">
+      <h1>Contact Us</h1>
+      <p>We'd love to hear from you</p>
+    </div>
+  </section>
+
+  <!-- Contact Grid -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid reveal">
+        <!-- LEFT: Contact Form -->
+        <div class="contact-form">
+          <h3 style="margin-bottom: 25px;">Send Us a Message</h3>
+          <form id="contact-form" data-api="/api/contact">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" required>
+              <span class="form-error">Please enter your name</span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required>
+              <span class="form-error">Please enter a valid email</span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+              <span class="form-error">Please enter a valid 10-digit number</span>
+            </div>
+            <div class="form-group">
+              <label for="interest">I'm Interested In</label>
+              <select id="interest" name="interest" required>
+                <option value="">Select an option</option>
+                <option value="General Inquiry">General Inquiry</option>
+                <option value="Membership">Membership</option>
+                <option value="Personal Training">Personal Training</option>
+                <option value="Group Classes">Group Classes</option>
+                <option value="Other">Other</option>
+              </select>
+              <span class="form-error">Please select an option</span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required></textarea>
+              <span class="form-error">Please enter your message</span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+            <div class="form-success">Thank you! We will contact you soon.</div>
+          </form>
+        </div>
+        <!-- RIGHT: Contact Info -->
+        <div class="contact-info">
+          <div class="contact-info-card">
+            <h3>Get In Touch</h3>
+            <div class="contact-info-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <p><%= gym.address.street %>, <%= gym.address.city %>, <%= gym.address.state %> <%= gym.address.zip %></p>
+            </div>
+            <div class="contact-info-item">
+              <i class="fas fa-phone"></i>
+              <p><a href="tel:<%= gym.phone.replace(/\s/g,'') %>"><%= gym.phone %></a></p>
+            </div>
+            <div class="contact-info-item">
+              <i class="fas fa-envelope"></i>
+              <p><a href="mailto:<%= gym.email %>"><%= gym.email %></a></p>
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <h3>Operating Hours</h3>
+            <div class="hours-grid">
+              <% gym.hours.forEach(function(h) { %>
+              <div class="hours-row">
+                <span><%= h.day %></span>
+                <span><%= h.time %></span>
+              </div>
+              <% }); %>
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <h3>Find Us</h3>
+            <div class="map-container">
+              <iframe src="<%= gym.mapEmbedUrl %>" allowfullscreen loading="lazy"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Links -->
+  <section class="section" style="background: var(--bg-secondary); padding: 40px 0;">
+    <div class="container" style="text-align: center;">
+      <h3 style="margin-bottom: 20px;">Follow Us</h3>
+      <div class="footer-social" style="justify-content: center;">
+        <a href="https://instagram.com/<%= gym.instagram.replace('@','') %>" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://facebook.com/<%= gym.facebook %>" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://youtube.com/<%= gym.youtube %>" target="_blank"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Ready to Join?</h2>
+      <p>Start your fitness journey today with a free 3-day trial.</p>
+      <a href="/pricing" class="btn btn-primary btn-lg">View Plans</a>
+    </div>
+  </section>
+
+  <%- include('partials/footer') %>
+  <%- include('partials/scripts') %>
+</body>
+</html>

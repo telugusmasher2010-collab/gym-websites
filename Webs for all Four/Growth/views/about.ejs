@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head', { pageTitle: 'About Us', pageDesc: 'Learn about Growth Gym\'s story, mission, and values. Founded in 2018 in Pune, we\'ve helped 500+ members transform their lives.' }) %>
+</head>
+<body>
+  <%- include('partials/nav') %>
+
+  <!-- ==================== PAGE HERO ==================== -->
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content">
+      <h1 class="page-hero-title">About Us</h1>
+      <p class="page-hero-subtitle">Built different. Trained harder. Proven results.</p>
+    </div>
+  </section>
+
+  <!-- ==================== GYM STORY ==================== -->
+  <section class="section" id="story">
+    <div class="container">
+      <div class="about-story">
+        <div class="about-story-text reveal-left">
+          <span class="section-label">Our Beginning</span>
+          <h2 class="section-title">The <%= gym.gymName %> Story</h2>
+          <div class="section-divider"></div>
+          <p>We started in 2018 with nothing but a dream and a lot of iron. Koregaon Park, Pune — a small studio with big ambitions.</p>
+          <p>Most gyms sell memberships. We build bodies. Most gyms offer machines. We offer transformation. That's the difference.</p>
+          <p>Every trainer here is certified, experienced, and personally invested in your results. No cookie-cutter programs. No half-hearted coaching. Just real guidance from people who've been where you want to go.</p>
+          <p>Today, <strong><%= gym.stats.members %>+ members</strong> strong with <strong><%= gym.stats.trainers %> certified trainers</strong>. We're not just a gym — we're a movement.</p>
+        </div>
+        <div class="about-story-image reveal-right">
+          <div class="about-image-placeholder">
+            <i class="fas fa-dumbbell"></i>
+            <span>Growth Gym</span>
+            <span class="about-year">Est. 2018</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MISSION & VALUES ==================== -->
+  <section class="section" id="mission">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">What Drives Us</span>
+        <h2 class="section-title">Our Mission</h2>
+        <div class="section-divider"></div>
+        <p class="section-desc">To empower every individual to become the strongest version of themselves — physically, mentally, and emotionally.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal" style="animation-delay: 0s">
+          <div class="feature-card-icon">
+            <i class="fas fa-trophy"></i>
+          </div>
+          <h3>Excellence</h3>
+          <p>From our equipment to our training methods, we maintain the highest standards. No shortcuts, no compromises — only the best for our members.</p>
+        </div>
+        <div class="feature-card reveal" style="animation-delay: 0.15s">
+          <div class="feature-card-icon">
+            <i class="fas fa-people-group"></i>
+          </div>
+          <h3>Community</h3>
+          <p>We're more than a gym — we're a family. Our members support each other, celebrate wins together, and push through challenges as one.</p>
+        </div>
+        <div class="feature-card reveal" style="animation-delay: 0.3s">
+          <div class="feature-card-icon">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <h3>Results</h3>
+          <p>Everything we do is measured by outcomes. Our programs are data-driven, our trainers track progress, and our members see real, lasting change.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== WHY CHOOSE US ==================== -->
+  <section class="section" id="why-us">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">The Growth Difference</span>
+        <h2 class="section-title">Why Choose <%= gym.gymName %></h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal" style="animation-delay: 0s">
+          <div class="feature-card-icon">
+            <i class="fas fa-user-graduate"></i>
+          </div>
+          <h3>Certified Trainers</h3>
+          <p>Every trainer holds nationally recognized certifications (K11, NSCA, ACE). Continuous education ensures they stay ahead of the curve.</p>
+        </div>
+        <div class="feature-card reveal" style="animation-delay: 0.1s">
+          <div class="feature-card-icon">
+            <i class="fas fa-gear"></i>
+          </div>
+          <h3>Modern Equipment</h3>
+          <p>Premium machines, free weights, and functional training zones. We invest in the best equipment so you can train with confidence.</p>
+        </div>
+        <div class="feature-card reveal" style="animation-delay: 0.2s">
+          <div class="feature-card-icon">
+            <i class="fas fa-list-check"></i>
+          </div>
+          <h3>Personalized Plans</h3>
+          <p>No cookie-cutter routines. Every member gets a plan tailored to their goals, fitness level, and schedule — adjusted as you progress.</p>
+        </div>
+        <div class="feature-card reveal" style="animation-delay: 0.3s">
+          <div class="feature-card-icon">
+            <i class="fas fa-heart"></i>
+          </div>
+          <h3>Supportive Community</h3>
+          <p>A judgment-free zone where beginners feel welcome and veterans feel challenged. Our community is our greatest strength.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FACILITY GALLERY ==================== -->
+  <section class="section" id="facility">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Our Space</span>
+        <h2 class="section-title">Facility Gallery</h2>
+        <div class="section-divider"></div>
+        <p class="section-desc">A glimpse inside our state-of-the-art facility in Koregaon Park, Pune.</p>
+      </div>
+      <div class="gallery-grid reveal">
+        <div class="gallery-item">
+          <div class="gallery-placeholder">
+            <i class="fas fa-dumbbell"></i>
+            <span>Gym Floor</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-placeholder">
+            <i class="fas fa-heart-pulse"></i>
+            <span>Cardio Zone</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-placeholder">
+            <i class="fas fa-fire"></i>
+            <span>CrossFit Area</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-placeholder">
+            <i class="fas fa-spa"></i>
+            <span>Yoga Studio</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-placeholder">
+            <i class="fas fa-sauna"></i>
+            <span>Recovery Zone</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-placeholder">
+            <i class="fas fa-shirt"></i>
+            <span>Locker Room</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TIMELINE ==================== -->
+  <section class="section" id="timeline">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Our Journey</span>
+        <h2 class="section-title">Milestones</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="timeline reveal">
+        <div class="timeline-item">
+          <div class="timeline-year">2018</div>
+          <div class="timeline-content">
+            <h3>Founded</h3>
+            <p><%= gym.gymName %> opened its doors in Koregaon Park, Pune, with a vision to redefine the gym experience. Started with a small team and a big dream.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2021</div>
+          <div class="timeline-content">
+            <h3>Expanded</h3>
+            <p>Doubled our floor space, added a dedicated CrossFit zone, yoga studio, and recovery area. Grew our trainer team to meet rising demand.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2024</div>
+          <div class="timeline-content">
+            <h3><%= gym.stats.members %>+ Members</h3>
+            <p>Crossed the <%= gym.stats.members %>-member milestone. Launched personalized nutrition programs and expanded our transformation coaching to serve the community better.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CTA ==================== -->
+  <section class="cta-section reveal">
+    <div class="container">
+      <h2>Ready to Start?</h2>
+      <p>Join the <%= gym.gymName %> family and begin your transformation today.</p>
+      <div class="hero-buttons">
+        <a href="/pricing" class="btn btn-primary btn-lg">View Plans</a>
+        <a href="/contact" class="btn btn-secondary btn-lg">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <%- include('partials/footer') %>
+  <%- include('partials/scripts') %>
+</body>
+</html>

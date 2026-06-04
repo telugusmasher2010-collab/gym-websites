@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head', { pageTitle: 'Home', pageDesc: 'Premium fitness experience in Pune. Strength training, CrossFit, yoga, HIIT and personal training. Elevate your potential at Growth Gym.' }) %>
+</head>
+<body>
+  <%- include('partials/nav') %>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-label"><%= gym.gymName %> GYM</span>
+      <h1 class="hero-title">Crush Your Limits</h1>
+      <p class="hero-subtitle"><%= gym.gymDesc %></p>
+      <div class="hero-buttons">
+        <a href="/contact" class="btn btn-primary btn-lg">Claim Free Trial</a>
+        <a href="/programs" class="btn btn-secondary btn-lg">See Programs</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== STATS BAR ==================== -->
+  <section class="stats-bar reveal">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <span class="stat-number" data-count="<%= gym.stats.members %>" data-suffix="+">0</span>
+          <span class="stat-label">Members</span>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-number" data-count="<%= gym.stats.trainers %>" data-suffix="+">0</span>
+          <span class="stat-label">Trainers</span>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-number" data-count="<%= gym.stats.years %>" data-suffix="+">0</span>
+          <span class="stat-label">Years</span>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-number" data-count="<%= gym.stats.transformations %>" data-suffix="+">0</span>
+          <span class="stat-label">Transformations</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROGRAMS PREVIEW ==================== -->
+  <section class="section" id="programs">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">What We Do</span>
+        <h2 class="section-title">Pick Your Weapon</h2>
+        <div class="section-divider"></div>
+        <p class="section-desc">Six ways to transform your body. Every program is designed to push you harder than you've ever been pushed.</p>
+      </div>
+      <div class="programs-grid">
+        <% gym.programs.forEach(function(program, index) { %>
+        <div class="program-card reveal" style="animation-delay: <%= index * 0.1 %>s">
+          <div class="program-card-icon">
+            <i class="fas <%= program.icon %>"></i>
+          </div>
+          <div class="program-card-body">
+            <h3><%= program.title %></h3>
+            <p><%= program.desc %></p>
+            <ul class="program-card-features">
+              <% program.features.forEach(function(feature) { %>
+              <li><i class="fas fa-check"></i> <%= feature %></li>
+              <% }); %>
+            </ul>
+            <a href="/programs" class="btn btn-secondary">Learn More</a>
+          </div>
+        </div>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TRANSFORMATIONS PREVIEW ==================== -->
+  <section class="section" id="transformations">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Proof</span>
+        <h2 class="section-title">These Are Real People</h2>
+        <div class="section-divider"></div>
+        <p class="section-desc">No photoshop, no shortcuts. Just consistency, sweat, and the right guidance.</p>
+      </div>
+      <div class="transformations-grid">
+        <% gym.transformations.forEach(function(trans, index) { %>
+        <div class="transformation-card reveal" style="animation-delay: <%= index * 0.15 %>s">
+          <div class="ba-slider">
+            <div class="ba-image before">
+              <div class="ba-placeholder">
+                <i class="fas fa-user"></i>
+                <span>Before</span>
+              </div>
+            </div>
+            <div class="ba-image after">
+              <div class="ba-placeholder">
+                <i class="fas fa-user-check"></i>
+                <span>After</span>
+              </div>
+            </div>
+            <div class="ba-handle"></div>
+          </div>
+          <div class="transformation-info">
+            <h4><%= trans.name %></h4>
+            <p class="transformation-stats">
+              <span><i class="fas fa-clock"></i> <%= trans.duration %></span>
+              <% if (trans.weightLost) { %>
+              <span><i class="fas fa-weight-scale"></i> Lost <%= trans.weightLost %></span>
+              <% } %>
+              <% if (trans.muscleGain) { %>
+              <span><i class="fas fa-dumbbell"></i> <%= trans.muscleGain %></span>
+              <% } %>
+            </p>
+            <p class="transformation-story">"<%= trans.story %>"</p>
+          </div>
+        </div>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TESTIMONIALS ==================== -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Don't Take Our Word</span>
+        <h2 class="section-title">Hear It From Them</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="testimonials-carousel reveal">
+        <div class="testimonials-track">
+          <% gym.testimonials.forEach(function(testimonial) { %>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <% for (let i = 0; i < testimonial.rating; i++) { %>
+              <i class="fas fa-star"></i>
+              <% } %>
+            </div>
+            <p class="testimonial-text">"<%= testimonial.text %>"</p>
+            <div class="testimonial-author">
+              <span class="testimonial-name"><%= testimonial.name %></span>
+              <span class="testimonial-date"><%= testimonial.date %></span>
+            </div>
+          </div>
+          <% }); %>
+        </div>
+        <div class="testimonial-dots">
+          <% gym.testimonials.forEach(function(testimonial, index) { %>
+          <button class="testimonial-dot<%= index === 0 ? ' active' : '' %>" data-index="<%= index %>"></button>
+          <% }); %>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PRICING PREVIEW ==================== -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">No Excuses</span>
+        <h2 class="section-title">Pick Your Plan</h2>
+        <div class="section-divider"></div>
+        <p class="section-desc">No hidden fees. No lock-in contracts. Just results.</p>
+      </div>
+      <div class="pricing-grid">
+        <% var planKeys = ['basic', 'pro', 'elite']; %>
+        <% planKeys.forEach(function(key, index) { %>
+        <% var plan = gym.plans[key]; %>
+        <div class="pricing-card<%= plan.featured ? ' featured' : '' %> reveal" style="animation-delay: <%= index * 0.15 %>s">
+          <% if (plan.featured) { %>
+          <span class="pricing-badge">Most Popular</span>
+          <% } %>
+          <h3 class="pricing-name"><%= plan.name %></h3>
+          <div class="pricing-price">
+            <span class="currency">&#8377;</span>
+            <span class="amount"><%= plan.priceMonthly.toLocaleString('en-IN') %></span>
+            <span class="period">/month</span>
+          </div>
+          <ul class="pricing-features">
+            <% plan.features.forEach(function(feature) { %>
+            <li class="<%= feature.included ? '' : 'disabled' %>">
+              <i class="fas <%= feature.included ? 'fa-check' : 'fa-xmark' %>"></i>
+              <%= feature.text %>
+            </li>
+            <% }); %>
+          </ul>
+          <a href="/contact" class="btn <%= plan.featured ? 'btn-primary' : 'btn-secondary' %> btn-lg">Get Started</a>
+        </div>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FAQ ==================== -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Questions</span>
+        <h2 class="section-title">You Ask, We Answer</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="faq-list reveal">
+        <% gym.faq.forEach(function(item, index) { %>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span><%= item.question %></span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p><%= item.answer %></p>
+            </div>
+          </div>
+        </div>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CTA ==================== -->
+  <section class="cta-section reveal">
+    <div class="container">
+      <h2>Stop Thinking. Start Lifting.</h2>
+      <p>Your transformation starts with one decision. Walk in today — first 3 days are on us.</p>
+      <div class="hero-buttons">
+        <a href="/contact" class="btn btn-primary btn-lg">Claim Free Trial</a>
+        <a href="/pricing" class="btn btn-secondary btn-lg">See Plans</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT PREVIEW ==================== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Find Us</span>
+        <h2 class="section-title">Come See For Yourself</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="contact-info reveal">
+        <div class="contact-info-card">
+          <div class="contact-info-item">
+            <i class="fas fa-location-dot"></i>
+            <div>
+              <h4>Address</h4>
+              <p><%= gym.address.street %>, <%= gym.address.city %>, <%= gym.address.state %> - <%= gym.address.zip %></p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <h4>Phone</h4>
+              <p><a href="tel:<%= gym.phone %>"><%= gym.phone %></a></p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <p><a href="mailto:<%= gym.email %>"><%= gym.email %></a></p>
+            </div>
+          </div>
+        </div>
+        <div class="hours-grid">
+          <h4><i class="fas fa-clock"></i> Gym Hours</h4>
+          <% gym.hours.forEach(function(h) { %>
+          <div class="hours-row">
+            <span><%= h.day %></span>
+            <span><%= h.time %></span>
+          </div>
+          <% }); %>
+        </div>
+      </div>
+      <div class="map-container reveal">
+        <iframe
+          src="<%= gym.mapEmbedUrl %>"
+          width="100%"
+          height="400"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <%- include('partials/footer') %>
+  <%- include('partials/scripts') %>
+</body>
+</html>

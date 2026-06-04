@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\telug\\\\OneDrive\\\\Documents\\\\Clients\\\\GYM\\\\Webs for all Four\\\\Scale\" -Force)",
+      "Bash(Select-Object Name, Mode, Length, LastWriteTime)",
+      "Bash(curl -L -o gym-hero.jpg \"https://images.unsplash.com/photo-1534438327276-14ee5C76a67a?w=1920&q=80\")",
+      "Bash(curl -L -o gym-interior.jpg \"https://images.unsplash.com/photo-1540666213615-398396ec9385?w=1200&q=80\")",
+      "Bash(curl -L -o gym-equipment.jpg \"https://images.unsplash.com/photo-1534258912399-d82a6f13021c?w=800&q=80\")",
+      "Bash(curl -L -o gym-workout.jpg \"https://images.unsplash.com/photo-1571902251281-3223559b5f84?w=800&q=80\")",
+      "Bash(curl -L -o gym-trainer.jpg \"https://images.unsplash.com/photo-1567013352226-36227900381b?w=800&q=80\")",
+      "Bash(curl -L -o gym-intro.mp4 \"https://www.pexels.com/download/video/4763828/\" --user-agent \"Mozilla/5.0\")",
+      "Bash(powershell -Command \"Invoke-WebRequest -Uri 'https://images.unsplash.com/photo-1534438327276-14ee5C76a67a?w=1920&q=80' -OutFile 'c:\\\\Users\\\\telug\\\\OneDrive\\\\Documents\\\\Clients\\\\GYM\\\\Webs for all Four\\\\Scale\\\\assets\\\\images\\\\gym-hero.jpg' -UserAgent 'Mozilla/5.0'\")",
+      "Bash(powershell -Command \"Get-ChildItem 'c:\\\\Users\\\\telug\\\\OneDrive\\\\Documents\\\\Clients\\\\GYM\\\\Webs for all Four\\\\Scale\\\\assets\\\\images\\\\*.jpg' | Select-Object Name, Length\")",
+      "Bash(rm \"c:\\\\Users\\\\telug\\\\OneDrive\\\\Documents\\\\Clients\\\\GYM\\\\Webs for all Four\\\\Scale\\\\assets\\\\images\\\\gym-\"*.jpg)",
+      "Bash(powershell -Command \"[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; Invoke-WebRequest -Uri 'https://images.unsplash.com/photo-1534438327276-14ee5C76a67a?w=1920&q=80&auto=format' -OutFile 'c:\\\\Users\\\\telug\\\\OneDrive\\\\Documents\\\\Clients\\\\GYM\\\\Webs for all Four\\\\Scale\\\\assets\\\\images\\\\gym-hero.jpg' -Headers @{'User-Agent'='Mozilla/5.0 \\(Windows NT 10.0; Win64; x64\\) AppleWebKit/537.36'}\")",
+      "Bash(rm \"c:\\\\Users\\\\telug\\\\OneDrive\\\\Documents\\\\Clients\\\\GYM\\\\Webs for all Four\\\\Scale\\\\assets\\\\videos\\\\gym-intro.mp4\" 2>/dev/null; rm \"c:\\\\Users\\\\telug\\\\OneDrive\\\\Documents\\\\Clients\\\\GYM\\\\Webs for all Four\\\\Scale\\\\assets\\\\images\\\\gym-\"*.jpg 2>/dev/null; ls -la \"c:\\\\Users\\\\telug\\\\OneDrive\\\\Documents\\\\Clients\\\\GYM\\\\Webs for all Four\\\\Scale\\\\assets\\\\videos\" && ls -la \"c:\\\\Users\\\\telug\\\\OneDrive\\\\Documents\\\\Clients\\\\GYM\\\\Webs for all Four\\\\Scale\\\\assets\\\\images\")",
+      "Bash(rm \"c:\\\\Users\\\\telug\\\\OneDrive\\\\Documents\\\\Clients\\\\GYM\\\\Webs for all Four\\\\Scale\\\\assets\\\\images\\\\gym-\"*.jpg 2>/dev/null; ls -la \"c:\\\\Users\\\\telug\\\\OneDrive\\\\Documents\\\\Clients\\\\GYM\\\\Webs for all Four\\\\Scale\\\\assets\\\\images\")"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\telug\\OneDrive\\Documents\\Clients\\GYM\\Webs for all Four\\Scale\\assets\\images"
+    ]
+  }
+}

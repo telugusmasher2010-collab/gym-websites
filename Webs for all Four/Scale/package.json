@@ -1,0 +1,12 @@
+{
+  "name": "scale-gym",
+  "version": "1.0.0",
+  "description": "Scale Gym - Professional Edge Theme",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head', { pageTitle: 'Membership Plans', pageDesc: 'Choose the plan that fits your goals. Starter, Pro, and Elite memberships at Growth Gym Pune.' }) %>
+</head>
+<body>
+  <%- include('partials/nav') %>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content">
+      <h1>Membership Plans</h1>
+      <p>No contracts. No hidden fees. Just results.</p>
+    </div>
+  </section>
+
+  <!-- PRICING SECTION -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Pricing</span>
+        <h2 class="section-title">Find Your Perfect Plan</h2>
+        <div class="section-divider"></div>
+        <p class="section-desc">Flexible membership options designed for every fitness level and budget.</p>
+      </div>
+
+      <!-- TOGGLE -->
+      <div class="pricing-toggle">
+        <span class="pricing-toggle-label active">Monthly</span>
+        <div class="pricing-switch"></div>
+        <span class="pricing-toggle-label">Yearly</span>
+        <span class="pricing-save">Save 20%</span>
+      </div>
+
+      <!-- PRICING CARDS -->
+      <div class="pricing-grid">
+        <% const planKeys = ['basic', 'pro', 'elite']; %>
+        <% planKeys.forEach(function(key) { %>
+          <% const plan = gym.plans[key]; %>
+          <div class="pricing-card reveal <%= plan.featured ? 'featured' : '' %>">
+            <% if (plan.featured) { %>
+              <span class="pricing-badge">Most Popular</span>
+            <% } %>
+            <h3><%= plan.name %></h3>
+            <div class="pricing-price" data-monthly="<%= plan.priceMonthly %>" data-yearly="<%= plan.priceYearly %>">
+              <span class="currency">₹</span><%= plan.priceMonthly.toLocaleString('en-IN') %>
+            </div>
+            <span class="pricing-period">/month</span>
+            <ul class="pricing-features">
+              <% plan.features.forEach(function(feature) { %>
+                <li class="<%= feature.included ? '' : 'excluded' %>">
+                  <i class="fas <%= feature.included ? 'fa-check' : 'fa-xmark' %>"></i>
+                  <%= feature.text %>
+                </li>
+              <% }); %>
+            </ul>
+            <a href="/contact" class="btn <%= plan.featured ? 'btn-primary' : 'btn-secondary' %> btn-lg">Get Started</a>
+          </div>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">FAQ</span>
+        <h2 class="section-title">Pricing Questions</h2>
+        <div class="section-divider"></div>
+        <p class="section-desc">Everything you need to know about our membership plans.</p>
+      </div>
+
+      <div class="faq-list">
+        <% gym.faq.slice(0, 4).forEach(function(item) { %>
+          <div class="faq-item reveal">
+            <button class="faq-question">
+              <h4><%= item.question %></h4>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p><%= item.answer %></p>
+              </div>
+            </div>
+          </div>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="section cta-section">
+    <div class="container">
+      <h2 class="section-title">Start Your Journey</h2>
+      <p class="section-desc">Join Growth Gym today and take the first step towards the best version of yourself.</p>
+      <a href="/contact" class="btn btn-primary btn-lg">Join Now</a>
+      <a href="/programs" class="btn btn-secondary btn-lg">View Programs</a>
+    </div>
+  </section>
+
+  <%- include('partials/footer') %>
+  <%- include('partials/scripts') %>
+</body>
+</html>

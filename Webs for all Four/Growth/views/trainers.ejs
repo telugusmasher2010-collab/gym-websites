@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head', { pageTitle: 'Trainers', pageDesc: 'Meet our expert trainers' }) %>
+</head>
+<body>
+  <%- include('partials/nav') %>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content">
+      <h1 class="page-hero-title">Our Trainers</h1>
+      <p class="page-hero-subtitle">They've been where you want to go. Now they'll get you there.</p>
+    </div>
+  </section>
+
+  <!-- Trainers Grid -->
+  <section class="trainers-section reveal">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Meet The Team</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="trainers-grid">
+        <% gym.trainers.forEach(function(trainer) { %>
+        <div class="trainer-card">
+          <div class="trainer-card-image">
+            <i class="fas fa-user"></i>
+          </div>
+          <div class="trainer-card-body">
+            <h3><%= trainer.name %></h3>
+            <span class="trainer-card-role"><%= trainer.role %></span>
+            <p><%= trainer.bio %></p>
+            <div class="trainer-certs">
+              <% trainer.certs.forEach(function(cert) { %>
+              <span class="trainer-cert"><%= cert %></span>
+              <% }); %>
+            </div>
+          </div>
+        </div>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Method -->
+  <section class="method-section reveal">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">The Growth Method</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-card-icon">
+            <i class="fas fa-heart-pulse"></i>
+          </div>
+          <h3>Biometric Analysis</h3>
+          <p>Data-driven assessments that map your unique physiology to build a program engineered for your body.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card-icon">
+            <i class="fas fa-apple-whole"></i>
+          </div>
+          <h3>Tailored Nutrition</h3>
+          <p>Custom meal strategies calibrated to your goals, preferences, and metabolic profile for sustainable results.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card-icon">
+            <i class="fas fa-bullseye"></i>
+          </div>
+          <h3>Form Mastery</h3>
+          <p>Precision coaching that perfects every movement, maximizing gains while eliminating injury risk.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section reveal">
+    <div class="container">
+      <h2>Train With The Best</h2>
+      <p>Ready to experience elite-level coaching? Your transformation starts with a single step.</p>
+      <div class="cta-buttons">
+        <a href="/contact" class="btn btn-primary">Get Started</a>
+        <a href="/pricing" class="btn btn-outline">View Pricing</a>
+      </div>
+    </div>
+  </section>
+
+  <%- include('partials/footer') %>
+  <%- include('partials/scripts') %>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head', { pageTitle: 'Reviews', pageDesc: 'See what our members say about Growth Gym' }) %>
+</head>
+<body>
+  <%- include('partials/nav') %>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content">
+      <h1>Reviews</h1>
+      <p>Don't take our word for it.听听 theirs.</p>
+    </div>
+  </section>
+
+  <!-- Reviews Summary + Grid -->
+  <section class="section">
+    <div class="container">
+      <div class="reviews-summary reveal">
+        <div class="reviews-rating">4.9</div>
+        <div class="reviews-stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="reviews-count">Based on 200+ Google Reviews</p>
+      </div>
+      <div class="reviews-grid">
+        <% gym.testimonials.forEach(function(t) { %>
+        <div class="review-card reveal">
+          <div class="review-card-header">
+            <div class="review-avatar"><%= t.name.charAt(0) %></div>
+            <div class="review-author">
+              <h4><%= t.name %></h4>
+              <span class="review-date"><%= t.date %></span>
+            </div>
+          </div>
+          <div class="review-stars">
+            <% for (let i = 0; i < t.rating; i++) { %>
+            <i class="fas fa-star"></i>
+            <% } %>
+          </div>
+          <p><%= t.text %></p>
+        </div>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Join Our Community</h2>
+      <p>Experience why 500+ members trust Growth Gym for their fitness journey.</p>
+      <a href="/contact" class="btn btn-primary btn-lg">Claim Free Trial</a>
+      <a href="/pricing" class="btn btn-secondary btn-lg" style="margin-left: 15px;">View Plans</a>
+    </div>
+  </section>
+
+  <%- include('partials/footer') %>
+  <%- include('partials/scripts') %>
+</body>
+</html>

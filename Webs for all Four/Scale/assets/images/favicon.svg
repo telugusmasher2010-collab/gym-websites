@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#0A0A0A" rx="8"/>
+  <text x="32" y="28" font-family="Arial Black, sans-serif" font-size="14" font-weight="bold" fill="#D4AF37" text-anchor="middle">SCALE</text>
+  <rect x="12" y="33" width="40" height="3" fill="#D4AF37" rx="1.5"/>
+  <text x="32" y="50" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="3">GYM</text>
+</svg>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head', { pageTitle: 'Gallery', pageDesc: 'A glimpse into the Growth Gym experience' }) %>
+</head>
+<body>
+  <%- include('partials/nav') %>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content">
+      <h1>Our Gallery</h1>
+      <p>This is where champions are made.</p>
+    </div>
+  </section>
+
+  <!-- Gallery Filters + Grid -->
+  <section class="section">
+    <div class="container">
+      <div class="gallery-filters">
+        <% gym.galleryCategories.forEach(function(cat, i) { %>
+        <button class="gallery-filter-btn <%= i === 0 ? 'active' : '' %>"><%= cat %></button>
+        <% }); %>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item" data-category="Gym Floor">
+          <i class="fas fa-dumbbell"></i>
+          <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item wide" data-category="Equipment">
+          <i class="fas fa-heart-pulse"></i>
+          <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-category="Classes">
+          <i class="fas fa-person-running"></i>
+          <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-category="Events">
+          <i class="fas fa-users"></i>
+          <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-category="Transformations">
+          <i class="fas fa-trophy"></i>
+          <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item wide" data-category="Gym Floor">
+          <i class="fas fa-fire"></i>
+          <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-category="Equipment">
+          <i class="fas fa-spa"></i>
+          <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-category="Classes">
+          <i class="fas fa-bolt"></i>
+          <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-category="Events">
+          <i class="fas fa-medal"></i>
+          <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item wide" data-category="Transformations">
+          <i class="fas fa-star"></i>
+          <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-category="Gym Floor">
+          <i class="fas fa-dumbbell"></i>
+          <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-category="Equipment">
+          <i class="fas fa-heart-pulse"></i>
+          <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox">
+    <button class="lightbox-close"><i class="fas fa-times"></i></button>
+    <button class="lightbox-nav lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+    <div class="lightbox-content"></div>
+    <button class="lightbox-nav lightbox-next"><i class="fas fa-chevron-right"></i></button>
+  </div>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Visit Us Today</h2>
+      <p>Experience our world-class facilities firsthand with a free trial.</p>
+      <a href="/contact" class="btn btn-primary btn-lg">Book a Visit</a>
+      <a href="/pricing" class="btn btn-secondary btn-lg" style="margin-left: 15px;">View Plans</a>
+    </div>
+  </section>
+
+  <%- include('partials/footer') %>
+  <%- include('partials/scripts') %>
+</body>
+</html>

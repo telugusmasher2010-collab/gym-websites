@@ -1,0 +1,242 @@
+{
+  "gymName": "Growth",
+  "gymTagline": "Crush Your Limits",
+  "gymDesc": "Fresh energy. Real results. A fitness community that grows with you — every rep, every day.",
+  "phone": "+91 98765 43210",
+  "whatsapp": "919876543210",
+  "email": "info@growthgym.in",
+  "instagram": "@growthgym",
+  "facebook": "growthgymofficial",
+  "youtube": "growthgym",
+  "address": {
+    "street": "45, MG Road, Koregaon Park",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "zip": "411001",
+    "country": "India"
+  },
+  "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3782.265!2d73.8877!3d18.5362!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTjCsDMyJzEwLjMiTiA3M8KwNTMnMTUuNyJF!5e0!3m2!1sen!2sin!4v1234567890",
+  "hours": [
+    { "day": "Monday - Friday", "time": "5:00 AM - 10:00 PM" },
+    { "day": "Saturday", "time": "6:00 AM - 8:00 PM" },
+    { "day": "Sunday", "time": "7:00 AM - 2:00 PM" }
+  ],
+  "stats": {
+    "members": 500,
+    "trainers": 15,
+    "years": 8,
+    "transformations": 150
+  },
+  "plans": {
+    "basic": {
+      "name": "Starter",
+      "priceMonthly": 2499,
+      "priceYearly": 23999,
+      "featured": false,
+      "features": [
+        { "text": "Access to gym floor", "included": true },
+        { "text": "Locker room access", "included": true },
+        { "text": "Free WiFi", "included": true },
+        { "text": "1 fitness assessment", "included": true },
+        { "text": "Group classes", "included": false },
+        { "text": "Personal training sessions", "included": false },
+        { "text": "Nutrition consultation", "included": false },
+        { "text": "Recovery zone access", "included": false }
+      ]
+    },
+    "pro": {
+      "name": "Pro",
+      "priceMonthly": 4499,
+      "priceYearly": 42999,
+      "featured": true,
+      "features": [
+        { "text": "Full gym access", "included": true },
+        { "text": "Unlimited group classes", "included": true },
+        { "text": "2 PT sessions/month", "included": true },
+        { "text": "Locker room + sauna", "included": true },
+        { "text": "1 nutrition consultation", "included": true },
+        { "text": "Free WiFi", "included": true },
+        { "text": "Body composition analysis", "included": true },
+        { "text": "Recovery zone access", "included": false }
+      ]
+    },
+    "elite": {
+      "name": "Elite",
+      "priceMonthly": 7999,
+      "priceYearly": 76999,
+      "featured": false,
+      "features": [
+        { "text": "24/7 gym access", "included": true },
+        { "text": "Unlimited group classes", "included": true },
+        { "text": "4 PT sessions/month", "included": true },
+        { "text": "Full recovery zone", "included": true },
+        { "text": "Monthly nutrition plan", "included": true },
+        { "text": "Body composition analysis", "included": true },
+        { "text": "Guest passes (2/month)", "included": true },
+        { "text": "Priority booking", "included": true }
+      ]
+    }
+  },
+  "programs": [
+    {
+      "id": "strength",
+      "title": "Strength Training",
+      "icon": "fa-dumbbell",
+      "desc": "Iron doesn't lie. Pick it up, put it down, repeat until you can't. Our strength program builds raw, functional power that shows.",
+      "features": ["Compound lifts", "Progressive overload", "Form correction", "Periodization"]
+    },
+    {
+      "id": "cardio",
+      "title": "Cardio Blast",
+      "icon": "fa-heart-pulse",
+      "desc": "Sweat is fat crying. Our cardio sessions will push your heart rate through the roof and melt away every excuse you've ever had.",
+      "features": ["Treadmill intervals", "Rowing circuits", "Battle ropes", "Jump rope drills"]
+    },
+    {
+      "id": "crossfit",
+      "title": "CrossFit",
+      "icon": "fa-fire",
+      "desc": "Not for the faint-hearted. Explosive movements, heavy lifts, and zero rest — CrossFit will break you down and rebuild you stronger.",
+      "features": ["Olympic lifts", "Box jumps", "Kettlebell work", "MetCon circuits"]
+    },
+    {
+      "id": "yoga",
+      "title": "Yoga & Mobility",
+      "icon": "fa-spa",
+      "desc": "Flexibility is strength in disguise. Our yoga sessions stretch your limits — literally — and help your body recover for the next battle.",
+      "features": ["Vinyasa flow", "Deep stretching", "Breathwork", "Meditation"]
+    },
+    {
+      "id": "hiit",
+      "title": "HIIT Training",
+      "icon": "fa-bolt",
+      "desc": "20 minutes of pure hell. HIIT burns more fat in less time than any other workout. If you can breathe at the end, you didn't go hard enough.",
+      "features": ["Tabata circuits", "Bodyweight blasts", "Plyometrics", "Core destruction"]
+    },
+    {
+      "id": "personal",
+      "title": "Personal Training",
+      "icon": "fa-user-check",
+      "desc": "Your goals, your trainer, your plan. One-on-one coaching that holds you accountable and pushes you past what you thought possible.",
+      "features": ["Custom programs", "Weekly check-ins", "Nutrition guidance", "Progress tracking"]
+    }
+  ],
+  "trainers": [
+    {
+      "name": "Raj Malhotra",
+      "role": "Head Trainer — Strength & Conditioning",
+      "bio": "12 years of experience training athletes and fitness enthusiasts. Certified from K11 Academy, Mumbai. Specializes in powerlifting and functional strength.",
+      "certs": ["K11 Certified", "NSCA-CSCS", "First Aid"],
+      "image": "trainer-1.svg"
+    },
+    {
+      "name": "Priya Sharma",
+      "role": "Lead Trainer — Yoga & Wellness",
+      "bio": "Internationally certified yoga instructor with 8 years of practice. Trained in Rishikesh. Combines traditional yoga with modern mobility work.",
+      "certs": ["RYT 500", "Sports Nutrition", "Rehab Specialist"],
+      "image": "trainer-2.svg"
+    },
+    {
+      "name": "Arjun Deshmukh",
+      "role": "CrossFit & HIIT Coach",
+      "bio": "Former national-level athlete turned fitness coach. 6 years of CrossFit coaching experience. Known for high-energy sessions that push boundaries.",
+      "certs": ["CrossFit L2", "ACE Certified", "Kettlebell Specialist"],
+      "image": "trainer-3.svg"
+    },
+    {
+      "name": "Neha Kapoor",
+      "role": "Nutrition & Transformation Expert",
+      "bio": "Masters in Sports Nutrition from Symbiosis, Pune. Helped 150+ clients achieve their dream physique through science-backed nutrition plans.",
+      "certs": ["ISSN-SNS", "Precision Nutrition", "Body Composition"],
+      "image": "trainer-4.svg"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Vikram Patil",
+      "text": "Growth Gym completely changed my lifestyle. Lost 18 kg in 6 months. The trainers here genuinely care about your progress, not just membership fees.",
+      "rating": 5,
+      "date": "15/03/2026"
+    },
+    {
+      "name": "Sneha Joshi",
+      "text": "Best investment I ever made. The Pro plan gives me everything I need — classes, personal training, and the community here is incredible.",
+      "rating": 5,
+      "date": "22/01/2026"
+    },
+    {
+      "name": "Amit Kulkarni",
+      "text": "I was skeptical about gym culture, but Growth made it comfortable. No judgment, just support. Put on 8 kg of muscle in my first year.",
+      "rating": 5,
+      "date": "10/02/2026"
+    },
+    {
+      "name": "Pooja Deshpande",
+      "text": "The yoga and mobility sessions are world-class. Priya ma'am really knows her stuff. My back pain is completely gone after 3 months.",
+      "rating": 5,
+      "date": "05/04/2026"
+    },
+    {
+      "name": "Rohan Mehta",
+      "text": "CrossFit here is no joke. Arjun pushes you to your limits but keeps it safe. I've never been this fit in my life. Worth every rupee.",
+      "rating": 5,
+      "date": "18/03/2026"
+    },
+    {
+      "name": "Ananya Singh",
+      "text": "Coming from another gym, the difference is night and day. Equipment is top-notch, trainers are qualified, and the vibe is electric.",
+      "rating": 5,
+      "date": "01/04/2026"
+    }
+  ],
+  "transformations": [
+    {
+      "name": "Rahul Verma",
+      "duration": "6 months",
+      "weightLost": "22 kg",
+      "story": "From 95 kg to 73 kg. Consistency and the right guidance made all the difference.",
+      "category": "weight-loss"
+    },
+    {
+      "name": "Sakshi More",
+      "duration": "8 months",
+      "muscleGain": "8 kg lean muscle",
+      "story": "Transformed from skinny to strong. Proper nutrition and progressive training changed everything.",
+      "category": "muscle-gain"
+    },
+    {
+      "name": "Deepak Rane",
+      "duration": "4 months",
+      "weightLost": "15 kg",
+      "story": "Post-wedding weight gain reversed. HIIT and nutrition coaching got me back on track fast.",
+      "category": "weight-loss"
+    }
+  ],
+  "faq": [
+    {
+      "question": "What are your membership plans?",
+      "answer": "We offer three plans — Starter (₹2,499/month), Pro (₹4,499/month), and Elite (₹7,999/month). Each plan comes with different levels of access and services. Visit our Pricing page for full details."
+    },
+    {
+      "question": "Do you offer personal training?",
+      "answer": "Yes! Our Pro plan includes 2 personal training sessions per month, and Elite includes 4. You can also purchase additional sessions separately. All our trainers are certified professionals."
+    },
+    {
+      "question": "Is there a free trial?",
+      "answer": "Absolutely. We offer a free 3-day trial for all new members. Just walk in with a valid ID, and our team will get you started. No commitment required."
+    },
+    {
+      "question": "What are your operating hours?",
+      "answer": "Monday to Friday: 5:00 AM - 10:00 PM, Saturday: 6:00 AM - 8:00 PM, Sunday: 7:00 AM - 2:00 PM. Elite members get 24/7 access."
+    },
+    {
+      "question": "Do you have nutrition guidance?",
+      "answer": "Yes. Pro members get 1 nutrition consultation per month, and Elite members receive a full monthly nutrition plan. Our certified nutritionist Neha Kapoor creates personalized diet plans based on your goals."
+    },
+    {
+      "question": "Can I freeze my membership?",
+      "answer": "Yes, you can freeze your membership for up to 30 days per year at no extra cost. Just inform us 7 days in advance. Additional freeze days are available at ₹500/week."
+    }
+  ],
+  "galleryCategories": ["All", "Gym Floor", "Equipment", "Classes", "Events", "Transformations"]
+}
