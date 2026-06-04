@@ -321,11 +321,11 @@
 </head>
 <body>
 
-  <!-- ── SETUP SCREEN (first-time only) ── -->
-  <div class="login-screen" id="setupScreen" style="display:none;">
+  <!-- ── AUTH SCREEN (Register + Login side by side) ── -->
+  <div class="login-screen" id="authScreen">
     <div class="login-box">
       <h1>Authority<span>Gym</span></h1>
-      <p>Create your admin account</p>
+      <p>Register New Account</p>
       <form id="setupForm">
         <div class="form-group">
           <label>Your Name</label>
@@ -346,13 +346,9 @@
         <div class="login-error" id="setupError">Something went wrong. Please try again.</div>
       </form>
     </div>
-  </div>
-
-  <!-- ── LOGIN SCREEN ── -->
-  <div class="login-screen" id="loginScreen" style="display:none;">
     <div class="login-box">
       <h1>Authority<span>Gym</span></h1>
-      <p>Admin Dashboard Login</p>
+      <p>Already Registered? Login</p>
       <form id="loginForm">
         <div class="form-group">
           <label>Email</label>
@@ -475,32 +471,14 @@
 
     // ── ELEMENTS ──
     const loginForm = document.getElementById('loginForm');
-    const loginScreen = document.getElementById('loginScreen');
-    const setupScreen = document.getElementById('setupScreen');
+    const authScreen = document.getElementById('authScreen');
     const setupForm = document.getElementById('setupForm');
     const dashboard = document.getElementById('dashboard');
     const loginError = document.getElementById('loginError');
 
-    // ── CHECK SETUP STATUS ──
-    async function checkSetup() {
-      try {
-        const res = await fetch('/api/admin/status');
-        const data = await res.json();
-        if (data.setup) {
-          loginScreen.style.display = 'flex';
-        } else {
-          setupScreen.style.display = 'flex';
-        }
-      } catch (err) {
-        loginScreen.style.display = 'flex';
-      }
-    }
-
     // Check if already logged in
     if (sessionStorage.getItem('adminLoggedIn')) {
       showDashboard(sessionStorage.getItem('adminName') || 'Admin');
-    } else {
-      checkSetup();
     }
 
     // ── SETUP FORM ──
@@ -564,8 +542,7 @@
     });
 
     function showDashboard(name) {
-      loginScreen.style.display = 'none';
-      setupScreen.style.display = 'none';
+      authScreen.style.display = 'none';
       dashboard.style.display = 'block';
       document.getElementById('adminName').textContent = 'Welcome, ' + (name || 'Admin');
       loadAllData();
@@ -576,7 +553,7 @@
       sessionStorage.removeItem('adminLoggedIn');
       sessionStorage.removeItem('adminName');
       dashboard.style.display = 'none';
-      loginScreen.style.display = 'flex';
+      authScreen.style.display = 'flex';
     });
 
     // ── TABS ──
