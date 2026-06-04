@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — Authority Gym</title>
+  <meta name="description" content="Take a look inside Authority Gym — world-class equipment, spacious training floors, group classes, and a community that pushes you beyond limits.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#9813;</text></svg>">
+</head>
+<body>
+  <div class="page-transition"></div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress"></div>
+
+  <!-- Loader -->
+  <div class="loader">
+    <div class="loader-spinner"></div>
+    <div class="loader-text">Authority</div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container-wide">
+      <a href="index.html" class="nav-logo">A<span>uthority</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="programs.html">Programs</a>
+        <a href="trainers.html">Trainers</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="transformations.html">Results</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="blog.html">Blog</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Join Now</a>
+      </div>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="programs.html">Programs</a>
+    <a href="trainers.html">Trainers</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="transformations.html">Results</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="blog.html">Blog</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="btn btn-primary">Join Now</a>
+  </div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-label">Behind the Walls</span>
+      <h1 class="page-hero-title">Our <span>Space</span></h1>
+      <p class="page-hero-subtitle">A look inside the home of champions — world-class equipment, expansive floors, and an atmosphere built for results.</p>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Photo Gallery</span>
+        <h2 class="section-title">Inside <span>Authority</span></h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <!-- Filters -->
+      <div class="gallery-filters">
+        <button class="gallery-filter-btn active" data-filter="all">All</button>
+        <button class="gallery-filter-btn" data-filter="gym-floor">Gym Floor</button>
+        <button class="gallery-filter-btn" data-filter="equipment">Equipment</button>
+        <button class="gallery-filter-btn" data-filter="classes">Classes</button>
+        <button class="gallery-filter-btn" data-filter="events">Events</button>
+        <button class="gallery-filter-btn" data-filter="behind">Behind the Scenes</button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="gallery-grid">
+
+        <!-- Gym Floor Items (4) -->
+        <div class="gallery-item wide" data-category="gym-floor" style="background:linear-gradient(135deg,#1A1A1A,#252525);display:flex;align-items:center;justify-content:center;">
+          <img src="assets/images/gym-interior.svg" alt="Gym Floor" style="width:100%;height:100%;object-fit:cover;">
+          <div class="gallery-item-overlay"><i class="fas fa-camera"></i></div>
+        </div>
+        <div class="gallery-item" data-category="gym-floor" style="background:linear-gradient(135deg,#181818,#222);display:flex;align-items:center;justify-content:center;">
+          <img src="assets/images/gallery-1.svg" alt="Gym Floor" style="width:100%;height:100%;object-fit:cover;">
+          <div class="gallery-item-overlay"><i class="fas fa-camera"></i></div>
+        </div>
+        <div class="gallery-item" data-category="gym-floor" style="background:linear-gradient(135deg,#1C1C1C,#282828);display:flex;align-items:center;justify-content:center;">
+          <img src="assets/images/gallery-2.svg" alt="Equipment" style="width:100%;height:100%;object-fit:cover;">
+          <div class="gallery-item-overlay"><i class="fas fa-camera"></i></div>
+        </div>
+        <div class="gallery-item" data-category="gym-floor" style="background:linear-gradient(135deg,#191919,#242424);display:flex;align-items:center;justify-content:center;">
+          <img src="assets/images/gallery-3.svg" alt="Classes" style="width:100%;height:100%;object-fit:cover;">
+          <div class="gallery-item-overlay"><i class="fas fa-camera"></i></div>
+        </div>
+
+        <!-- Equipment Items (3) -->
+        <div class="gallery-item" data-category="equipment" style="background:linear-gradient(135deg,#1B1B1B,#262626);display:flex;align-items:center;justify-content:center;">
+          <img src="assets/images/gallery-4.svg" alt="Events" style="width:100%;height:100%;object-fit:cover;">
+          <div class="gallery-item-overlay"><i class="fas fa-camera"></i></div>
+        </div>
+        <div class="gallery-item wide" data-category="equipment" style="background:linear-gradient(135deg,#171717,#232323);display:flex;align-items:center;justify-content:center;">
+          <img src="assets/images/gallery-5.svg" alt="Gym Floor" style="width:100%;height:100%;object-fit:cover;">
+          <div class="gallery-item-overlay"><i class="fas fa-camera"></i></div>
+        </div>
+        <div class="gallery-item" data-category="equipment" style="background:linear-gradient(135deg,#1A1A1A,#272727);display:flex;align-items:center;justify-content:center;">
+          <img src="assets/images/gallery-6.svg" alt="Equipment" style="width:100%;height:100%;object-fit:cover;">
+          <div class="gallery-item-overlay"><i class="fas fa-camera"></i></div>
+        </div>
+
+        <!-- Classes Items (2) -->
+        <div class="gallery-item" data-category="classes" style="background:linear-gradient(135deg,#181818,#252525);display:flex;align-items:center;justify-content:center;">
+          <img src="assets/images/gym-interior.svg" alt="Classes" style="width:100%;height:100%;object-fit:cover;">
+          <div class="gallery-item-overlay"><i class="fas fa-camera"></i></div>
+        </div>
+        <div class="gallery-item" data-category="classes" style="background:linear-gradient(135deg,#1C1C1C,#292929);display:flex;align-items:center;justify-content:center;">
+          <img src="assets/images/gallery-1.svg" alt="Events" style="width:100%;height:100%;object-fit:cover;">
+          <div class="gallery-item-overlay"><i class="fas fa-camera"></i></div>
+        </div>
+
+        <!-- Events Items (2) -->
+        <div class="gallery-item wide" data-category="events" style="background:linear-gradient(135deg,#1B1B1B,#242424);display:flex;align-items:center;justify-content:center;">
+          <img src="assets/images/gallery-2.svg" alt="Equipment" style="width:100%;height:100%;object-fit:cover;">
+          <div class="gallery-item-overlay"><i class="fas fa-camera"></i></div>
+        </div>
+        <div class="gallery-item" data-category="events" style="background:linear-gradient(135deg,#191919,#262626);display:flex;align-items:center;justify-content:center;">
+          <img src="assets/images/gallery-3.svg" alt="Behind the Scenes" style="width:100%;height:100%;object-fit:cover;">
+          <div class="gallery-item-overlay"><i class="fas fa-camera"></i></div>
+        </div>
+
+        <!-- Behind the Scenes (1) -->
+        <div class="gallery-item" data-category="behind" style="background:linear-gradient(135deg,#1A1A1A,#282828);display:flex;align-items:center;justify-content:center;">
+          <img src="assets/images/gallery-4.svg" alt="Gym Floor" style="width:100%;height:100%;object-fit:cover;">
+          <div class="gallery-item-overlay"><i class="fas fa-camera"></i></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <h2 class="cta-title">See It <span class="text-gold">In Person</span></h2>
+      <p class="cta-text">Photos can only show so much. Walk in for a free trial and experience Authority for yourself.</p>
+      <div class="hero-buttons">
+        <a href="contact.html" class="btn btn-primary btn-lg">Book a Visit</a>
+        <a href="pricing.html" class="btn btn-secondary btn-lg">View Plans</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container-wide">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">A<span>uthority</span></div>
+          <p class="footer-tagline">The gold standard in fitness excellence. Where elite coaching meets world-class facilities.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="trainers.html">Trainers</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">More</h4>
+          <ul class="footer-links">
+            <li><a href="transformations.html">Transformations</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <div class="footer-contact-item">
+            <i class="fas fa-location-dot"></i>
+            <span>42 Fitness Avenue, Koregaon Park, Pune</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone"></i>
+            <span>+91 98765 43210</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>info@authoritygym.com</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 Authority Gym. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <div class="whatsapp-float">
+    <a href="https://wa.me/919876543210?text=Hi!%20I'm%20interested%20in%20joining%20Authority%20Gym." class="whatsapp-btn" target="_blank">
+      <div class="whatsapp-pulse"></div>
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- Back to Top -->
+  <button class="back-to-top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose"><i class="fas fa-times"></i></button>
+    <button class="lightbox-prev" id="lightboxPrev"><i class="fas fa-chevron-left"></i></button>
+    <button class="lightbox-next" id="lightboxNext"><i class="fas fa-chevron-right"></i></button>
+    <img class="lightbox-img" id="lightboxImg" src="" alt="Gallery image">
+  </div>
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/phase2.js"></script>
+  <script src="assets/js/script.js"></script>
+
+  <!-- Gallery Filter & Lightbox Script -->
+  <script>
+    (function() {
+      /* --- Filter --- */
+      var filterBtns = document.querySelectorAll('.gallery-filter-btn');
+      var items = document.querySelectorAll('.gallery-item');
+
+      filterBtns.forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          filterBtns.forEach(function(b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          var filter = btn.dataset.filter;
+          items.forEach(function(item) {
+            if (filter === 'all' || item.dataset.category === filter) {
+              item.style.display = '';
+            } else {
+              item.style.display = 'none';
+            }
+          });
+        });
+      });
+
+      /* --- Lightbox --- */
+      var lightbox = document.getElementById('lightbox');
+      var lightboxImg = document.getElementById('lightboxImg');
+      var lightboxClose = document.getElementById('lightboxClose');
+      var lightboxPrev = document.getElementById('lightboxPrev');
+      var lightboxNext = document.getElementById('lightboxNext');
+      var currentIndex = 0;
+      var visibleItems = [];
+
+      function getVisibleItems() {
+        visibleItems = [];
+        items.forEach(function(item) {
+          if (item.style.display !== 'none') {
+            visibleItems.push(item);
+          }
+        });
+      }
+
+      function openLightbox(index) {
+        getVisibleItems();
+        currentIndex = index;
+        updateLightbox();
+        lightbox.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+
+      function updateLightbox() {
+        if (visibleItems.length === 0) return;
+        var item = visibleItems[currentIndex];
+        // Use background gradient as placeholder; swap to img src if real images exist
+        var img = item.querySelector('img');
+        if (img) {
+          lightboxImg.src = img.src;
+          lightboxImg.alt = img.alt;
+        } else {
+          lightboxImg.src = '';
+          lightboxImg.alt = 'Gallery image';
+        }
+      }
+
+      function nextImage() {
+        currentIndex = (currentIndex + 1) % visibleItems.length;
+        updateLightbox();
+      }
+
+      function prevImage() {
+        currentIndex = (currentIndex - 1 + visibleItems.length) % visibleItems.length;
+        updateLightbox();
+      }
+
+      items.forEach(function(item, index) {
+        item.addEventListener('click', function() {
+          getVisibleItems();
+          var visIndex = visibleItems.indexOf(item);
+          openLightbox(visIndex);
+        });
+      });
+
+      if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+      if (lightboxNext) lightboxNext.addEventListener('click', nextImage);
+      if (lightboxPrev) lightboxPrev.addEventListener('click', prevImage);
+
+      lightbox.addEventListener('click', function(e) {
+        if (e.target === lightbox) closeLightbox();
+      });
+
+      document.addEventListener('keydown', function(e) {
+        if (!lightbox.classList.contains('active')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowRight') nextImage();
+        if (e.key === 'ArrowLeft') prevImage();
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Class Schedule — Authority Gym</title>
+  <meta name="description" content="View the weekly class schedule at Authority Gym. Plan your week with strength, HIIT, CrossFit, yoga, and cardio classes led by certified coaches.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#9813;</text></svg>">
+</head>
+<body>
+  <div class="page-transition"></div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress"></div>
+
+  <!-- Loader -->
+  <div class="loader">
+    <div class="loader-spinner"></div>
+    <div class="loader-text">Authority</div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container-wide">
+      <a href="index.html" class="nav-logo">A<span>uthority</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="programs.html">Programs</a>
+        <a href="trainers.html">Trainers</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="transformations.html">Results</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="blog.html">Blog</a>
+        <a href="schedule.html" class="active">Schedule</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Join Now</a>
+      </div>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="programs.html">Programs</a>
+    <a href="trainers.html">Trainers</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="transformations.html">Results</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="blog.html">Blog</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="btn btn-primary">Join Now</a>
+  </div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="page-hero-title">Class <span>Schedule</span></h1>
+      <p class="page-hero-subtitle">Plan your week. Every class led by certified coaches.</p>
+    </div>
+  </section>
+
+  <!-- Schedule -->
+  <section class="section">
+    <div class="container">
+
+      <!-- Day Tabs -->
+      <div class="schedule-days">
+        <button class="schedule-day-btn active" data-day="monday">Mon</button>
+        <button class="schedule-day-btn" data-day="tuesday">Tue</button>
+        <button class="schedule-day-btn" data-day="wednesday">Wed</button>
+        <button class="schedule-day-btn" data-day="thursday">Thu</button>
+        <button class="schedule-day-btn" data-day="friday">Fri</button>
+        <button class="schedule-day-btn" data-day="saturday">Sat</button>
+        <button class="schedule-day-btn" data-day="sunday">Sun</button>
+      </div>
+
+      <!-- Monday -->
+      <div class="schedule-panel" data-day="monday">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Class</th>
+              <th>Trainer</th>
+              <th>Type</th>
+              <th>Duration</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>6:00 AM</td>
+              <td><span class="schedule-class-name">Morning Strength</span></td>
+              <td>Raj Malhotra</td>
+              <td><span class="schedule-class-type type-strength">Strength</span></td>
+              <td>60 min</td>
+            </tr>
+            <tr>
+              <td>8:00 AM</td>
+              <td><span class="schedule-class-name">HIIT Blast</span></td>
+              <td>Arjun Singh</td>
+              <td><span class="schedule-class-type type-hiit">HIIT</span></td>
+              <td>45 min</td>
+            </tr>
+            <tr>
+              <td>10:00 AM</td>
+              <td><span class="schedule-class-name">Yoga Flow</span></td>
+              <td>Priya Sharma</td>
+              <td><span class="schedule-class-type type-yoga">Yoga</span></td>
+              <td>60 min</td>
+            </tr>
+            <tr>
+              <td>5:00 PM</td>
+              <td><span class="schedule-class-name">CrossFit WOD</span></td>
+              <td>Arjun Singh</td>
+              <td><span class="schedule-class-type type-crossfit">CrossFit</span></td>
+              <td>60 min</td>
+            </tr>
+            <tr>
+              <td>7:00 PM</td>
+              <td><span class="schedule-class-name">Fat Burn Circuit</span></td>
+              <td>Neha Kapoor</td>
+              <td><span class="schedule-class-type type-cardio">Cardio</span></td>
+              <td>45 min</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Tuesday -->
+      <div class="schedule-panel" data-day="tuesday" style="display:none;">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Class</th>
+              <th>Trainer</th>
+              <th>Type</th>
+              <th>Duration</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>6:00 AM</td>
+              <td><span class="schedule-class-name">Power Lifting</span></td>
+              <td>Raj Malhotra</td>
+              <td><span class="schedule-class-type type-strength">Strength</span></td>
+              <td>75 min</td>
+            </tr>
+            <tr>
+              <td>9:00 AM</td>
+              <td><span class="schedule-class-name">Mobility Lab</span></td>
+              <td>Priya Sharma</td>
+              <td><span class="schedule-class-type type-yoga">Yoga</span></td>
+              <td>45 min</td>
+            </tr>
+            <tr>
+              <td>5:30 PM</td>
+              <td><span class="schedule-class-name">HIIT Express</span></td>
+              <td>Arjun Singh</td>
+              <td><span class="schedule-class-type type-hiit">HIIT</span></td>
+              <td>30 min</td>
+            </tr>
+            <tr>
+              <td>7:00 PM</td>
+              <td><span class="schedule-class-name">Strength Circuit</span></td>
+              <td>Raj Malhotra</td>
+              <td><span class="schedule-class-type type-strength">Strength</span></td>
+              <td>60 min</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Wednesday -->
+      <div class="schedule-panel" data-day="wednesday" style="display:none;">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Class</th>
+              <th>Trainer</th>
+              <th>Type</th>
+              <th>Duration</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>6:00 AM</td>
+              <td><span class="schedule-class-name">Morning HIIT</span></td>
+              <td>Arjun Singh</td>
+              <td><span class="schedule-class-type type-hiit">HIIT</span></td>
+              <td>45 min</td>
+            </tr>
+            <tr>
+              <td>8:00 AM</td>
+              <td><span class="schedule-class-name">Yoga Restore</span></td>
+              <td>Priya Sharma</td>
+              <td><span class="schedule-class-type type-yoga">Yoga</span></td>
+              <td>60 min</td>
+            </tr>
+            <tr>
+              <td>5:00 PM</td>
+              <td><span class="schedule-class-name">CrossFit Basics</span></td>
+              <td>Arjun Singh</td>
+              <td><span class="schedule-class-type type-crossfit">CrossFit</span></td>
+              <td>60 min</td>
+            </tr>
+            <tr>
+              <td>7:00 PM</td>
+              <td><span class="schedule-class-name">Full Body Strength</span></td>
+              <td>Raj Malhotra</td>
+              <td><span class="schedule-class-type type-strength">Strength</span></td>
+              <td>60 min</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Thursday -->
+      <div class="schedule-panel" data-day="thursday" style="display:none;">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Class</th>
+              <th>Trainer</th>
+              <th>Type</th>
+              <th>Duration</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>6:00 AM</td>
+              <td><span class="schedule-class-name">Cardio Burn</span></td>
+              <td>Neha Kapoor</td>
+              <td><span class="schedule-class-type type-cardio">Cardio</span></td>
+              <td>45 min</td>
+            </tr>
+            <tr>
+              <td>9:00 AM</td>
+              <td><span class="schedule-class-name">Vinyasa Flow</span></td>
+              <td>Priya Sharma</td>
+              <td><span class="schedule-class-type type-yoga">Yoga</span></td>
+              <td>60 min</td>
+            </tr>
+            <tr>
+              <td>5:30 PM</td>
+              <td><span class="schedule-class-name">Olympic Lifting</span></td>
+              <td>Raj Malhotra</td>
+              <td><span class="schedule-class-type type-strength">Strength</span></td>
+              <td>75 min</td>
+            </tr>
+            <tr>
+              <td>7:00 PM</td>
+              <td><span class="schedule-class-name">CrossFit WOD</span></td>
+              <td>Arjun Singh</td>
+              <td><span class="schedule-class-type type-crossfit">CrossFit</span></td>
+              <td>60 min</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Friday -->
+      <div class="schedule-panel" data-day="friday" style="display:none;">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Class</th>
+              <th>Trainer</th>
+              <th>Type</th>
+              <th>Duration</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>6:00 AM</td>
+              <td><span class="schedule-class-name">Strength &amp; Power</span></td>
+              <td>Raj Malhotra</td>
+              <td><span class="schedule-class-type type-strength">Strength</span></td>
+              <td>60 min</td>
+            </tr>
+            <tr>
+              <td>8:00 AM</td>
+              <td><span class="schedule-class-name">HIIT Friday</span></td>
+              <td>Arjun Singh</td>
+              <td><span class="schedule-class-type type-hiit">HIIT</span></td>
+              <td>45 min</td>
+            </tr>
+            <tr>
+              <td>10:00 AM</td>
+              <td><span class="schedule-class-name">Yoga Balance</span></td>
+              <td>Priya Sharma</td>
+              <td><span class="schedule-class-type type-yoga">Yoga</span></td>
+              <td>60 min</td>
+            </tr>
+            <tr>
+              <td>5:00 PM</td>
+              <td><span class="schedule-class-name">Fat Loss Friday</span></td>
+              <td>Neha Kapoor</td>
+              <td><span class="schedule-class-type type-cardio">Cardio</span></td>
+              <td>45 min</td>
+            </tr>
+            <tr>
+              <td>7:00 PM</td>
+              <td><span class="schedule-class-name">Open Gym WOD</span></td>
+              <td>Arjun Singh</td>
+              <td><span class="schedule-class-type type-crossfit">CrossFit</span></td>
+              <td>60 min</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Saturday -->
+      <div class="schedule-panel" data-day="saturday" style="display:none;">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Class</th>
+              <th>Trainer</th>
+              <th>Type</th>
+              <th>Duration</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>7:00 AM</td>
+              <td><span class="schedule-class-name">Weekend Warrior</span></td>
+              <td>Raj Malhotra</td>
+              <td><span class="schedule-class-type type-hiit">HIIT</span></td>
+              <td>60 min</td>
+            </tr>
+            <tr>
+              <td>9:00 AM</td>
+              <td><span class="schedule-class-name">Community WOD</span></td>
+              <td>Arjun Singh</td>
+              <td><span class="schedule-class-type type-crossfit">CrossFit</span></td>
+              <td>75 min</td>
+            </tr>
+            <tr>
+              <td>11:00 AM</td>
+              <td><span class="schedule-class-name">Yoga &amp; Meditation</span></td>
+              <td>Priya Sharma</td>
+              <td><span class="schedule-class-type type-yoga">Yoga</span></td>
+              <td>75 min</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Sunday -->
+      <div class="schedule-panel" data-day="sunday" style="display:none;">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Class</th>
+              <th>Trainer</th>
+              <th>Type</th>
+              <th>Duration</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>8:00 AM</td>
+              <td><span class="schedule-class-name">Sunrise Yoga</span></td>
+              <td>Priya Sharma</td>
+              <td><span class="schedule-class-type type-yoga">Yoga</span></td>
+              <td>60 min</td>
+            </tr>
+            <tr>
+              <td>10:00 AM</td>
+              <td><span class="schedule-class-name">Open Gym</span></td>
+              <td>Raj Malhotra</td>
+              <td><span class="schedule-class-type type-strength">Strength</span></td>
+              <td>120 min</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <h2 class="cta-title">Ready to <span class="text-gold">Join a Class</span>?</h2>
+      <p class="cta-text">Book your free trial session and experience our classes firsthand. No commitment required.</p>
+      <div class="hero-buttons">
+        <a href="contact.html" class="btn btn-primary btn-lg">Book Free Trial</a>
+        <a href="pricing.html" class="btn btn-secondary btn-lg">View Plans</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container-wide">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">A<span>uthority</span></div>
+          <p class="footer-tagline">The gold standard in fitness excellence. Where elite coaching meets world-class facilities.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="trainers.html">Trainers</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">More</h4>
+          <ul class="footer-links">
+            <li><a href="transformations.html">Transformations</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <div class="footer-contact-item">
+            <i class="fas fa-location-dot"></i>
+            <span>42 Fitness Avenue, Koregaon Park, Pune</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone"></i>
+            <span>+91 98765 43210</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>info@authoritygym.com</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 Authority Gym. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <div class="whatsapp-float">
+    <a href="https://wa.me/919876543210?text=Hi!%20I'm%20interested%20in%20joining%20Authority%20Gym." class="whatsapp-btn" target="_blank">
+      <div class="whatsapp-pulse"></div>
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- Back to Top -->
+  <button class="back-to-top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/phase2.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

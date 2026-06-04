@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#0f0f0f"/>
+  <rect x="200" y="200" width="200" height="180" rx="4" fill="none" stroke="#D4AF37" stroke-width="1" opacity="0.15"/>
+  <rect x="220" y="220" width="70" height="50" rx="2" fill="#D4AF37" opacity="0.05"/>
+  <rect x="310" y="220" width="70" height="50" rx="2" fill="#00D4FF" opacity="0.05"/>
+  <rect x="220" y="290" width="160" height="30" rx="2" fill="#D4AF37" opacity="0.03"/>
+  <text x="300" y="450" text-anchor="middle" font-family="Oswald,sans-serif" font-size="18" fill="#666" letter-spacing="3">GYM FLOOR</text>
+</svg>

@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — Authority Gym</title>
+  <meta name="description" content="Expert fitness insights, training tips, nutrition advice, and recovery strategies from the coaches at Authority Gym.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#9813;</text></svg>">
+</head>
+<body>
+  <div class="page-transition"></div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress"></div>
+
+  <!-- Loader -->
+  <div class="loader">
+    <div class="loader-spinner"></div>
+    <div class="loader-text">Authority</div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container-wide">
+      <a href="index.html" class="nav-logo">A<span>uthority</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="programs.html">Programs</a>
+        <a href="trainers.html">Trainers</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="transformations.html">Results</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="blog.html" class="active">Blog</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Join Now</a>
+      </div>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="programs.html">Programs</a>
+    <a href="trainers.html">Trainers</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="transformations.html">Results</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="blog.html">Blog</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="btn btn-primary">Join Now</a>
+  </div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="page-hero-title">Expert <span>Insights</span></h1>
+      <p class="page-hero-subtitle">Knowledge is power. Stay ahead with expert advice from our coaches.</p>
+    </div>
+  </section>
+
+  <!-- Featured Article -->
+  <section class="section">
+    <div class="container">
+      <div class="blog-featured">
+        <div class="blog-featured-image" style="border-radius:var(--radius-sm);min-height:300px;">
+          <img src="assets/images/blog-featured.svg" alt="Featured Article" style="width:100%;height:100%;object-fit:cover;">
+        </div>
+        <div>
+          <div class="blog-card-meta">
+            <span class="blog-card-category">Training</span>
+            <span class="blog-card-date">May 15, 2026</span>
+          </div>
+          <h2 class="blog-featured-title">The Science Behind Progressive Overload</h2>
+          <p class="blog-featured-excerpt">Why gradually increasing resistance is the key to continuous muscle growth and strength gains. Learn the physiological principles that make progressive overload the foundation of every effective training program, and how to apply it correctly to avoid plateaus.</p>
+          <div class="blog-card-author">
+            <div class="blog-card-author-avatar">RM</div>
+            <span class="blog-card-author-name">Raj Malhotra</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Grid -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+
+      <!-- Category Filters -->
+      <div class="blog-categories">
+        <button class="blog-cat-btn active" data-category="all">All</button>
+        <button class="blog-cat-btn" data-category="training">Training</button>
+        <button class="blog-cat-btn" data-category="nutrition">Nutrition</button>
+        <button class="blog-cat-btn" data-category="recovery">Recovery</button>
+      </div>
+
+      <!-- Blog Cards -->
+      <div class="blog-grid">
+
+        <!-- Card 1 -->
+        <div class="blog-card reveal" data-category="training">
+          <div class="blog-card-image" style="height:200px;"><img src="assets/images/program-strength.svg" alt="Blog" style="width:100%;height:100%;object-fit:cover;"></div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-card-category">Training</span>
+              <span class="blog-card-date">May 15, 2026</span>
+            </div>
+            <h3 class="blog-card-title">The Science Behind Progressive Overload</h3>
+            <p class="blog-card-excerpt">Why gradually increasing resistance is the key to continuous muscle growth and strength gains.</p>
+            <div class="blog-card-author">
+              <div class="blog-card-author-avatar">RM</div>
+              <span class="blog-card-author-name">Raj Malhotra</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="blog-card reveal" data-category="nutrition">
+          <div class="blog-card-image" style="height:200px;"><img src="assets/images/program-cardio.svg" alt="Blog" style="width:100%;height:100%;object-fit:cover;"></div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-card-category">Nutrition</span>
+              <span class="blog-card-date">May 10, 2026</span>
+            </div>
+            <h3 class="blog-card-title">Nutrition Myths That Are Killing Your Gains</h3>
+            <p class="blog-card-excerpt">Debunking the most common nutrition mistakes that hold people back from their fitness goals.</p>
+            <div class="blog-card-author">
+              <div class="blog-card-author-avatar">NK</div>
+              <span class="blog-card-author-name">Neha Kapoor</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="blog-card reveal" data-category="recovery">
+          <div class="blog-card-image" style="height:200px;"><img src="assets/images/gym-interior.svg" alt="Blog" style="width:100%;height:100%;object-fit:cover;"></div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-card-category">Recovery</span>
+              <span class="blog-card-date">May 5, 2026</span>
+            </div>
+            <h3 class="blog-card-title">Why Mobility Work Should Be Non-Negotiable</h3>
+            <p class="blog-card-excerpt">How 15 minutes of daily mobility work can prevent injuries and improve your lifting performance.</p>
+            <div class="blog-card-author">
+              <div class="blog-card-author-avatar">PS</div>
+              <span class="blog-card-author-name">Priya Sharma</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="blog-card reveal" data-category="training">
+          <div class="blog-card-image" style="height:200px;"><img src="assets/images/gallery-1.svg" alt="Blog" style="width:100%;height:100%;object-fit:cover;"></div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-card-category">Training</span>
+              <span class="blog-card-date">Apr 28, 2026</span>
+            </div>
+            <h3 class="blog-card-title">How to Build a Workout Routine That Works</h3>
+            <p class="blog-card-excerpt">A step-by-step guide to designing a training program that fits your goals, schedule, and experience level.</p>
+            <div class="blog-card-author">
+              <div class="blog-card-author-avatar">RM</div>
+              <span class="blog-card-author-name">Raj Malhotra</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="blog-card reveal" data-category="nutrition">
+          <div class="blog-card-image" style="height:200px;"><img src="assets/images/gallery-2.svg" alt="Blog" style="width:100%;height:100%;object-fit:cover;"></div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-card-category">Nutrition</span>
+              <span class="blog-card-date">Apr 20, 2026</span>
+            </div>
+            <h3 class="blog-card-title">The Truth About Protein Supplements</h3>
+            <p class="blog-card-excerpt">What science actually says about protein powders, when to take them, and whether you really need them.</p>
+            <div class="blog-card-author">
+              <div class="blog-card-author-avatar">NK</div>
+              <span class="blog-card-author-name">Neha Kapoor</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="blog-card reveal" data-category="training">
+          <div class="blog-card-image" style="height:200px;"><img src="assets/images/gallery-3.svg" alt="Blog" style="width:100%;height:100%;object-fit:cover;"></div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-card-category">Training</span>
+              <span class="blog-card-date">Apr 15, 2026</span>
+            </div>
+            <h3 class="blog-card-title">CrossFit vs Traditional Strength Training</h3>
+            <p class="blog-card-excerpt">Breaking down the pros and cons of both approaches to help you choose the right path for your goals.</p>
+            <div class="blog-card-author">
+              <div class="blog-card-author-avatar">AS</div>
+              <span class="blog-card-author-name">Arjun Singh</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="section bg-secondary">
+    <div class="container">
+      <div class="newsletter">
+        <h3 class="newsletter-title">Stay in the Loop</h3>
+        <p class="newsletter-text">Get weekly fitness tips, nutrition hacks, and exclusive member offers delivered to your inbox.</p>
+        <form class="newsletter-form" onsubmit="return false;">
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <h2 class="cta-title">Ready to <span class="text-gold">Transform</span>?</h2>
+      <p class="cta-text">Your first session is on us. Walk in, experience Authority, and decide if you're ready to level up.</p>
+      <div class="hero-buttons">
+        <a href="contact.html" class="btn btn-primary btn-lg">Claim Free Trial</a>
+        <a href="pricing.html" class="btn btn-secondary btn-lg">View Plans</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container-wide">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">A<span>uthority</span></div>
+          <p class="footer-tagline">The gold standard in fitness excellence. Where elite coaching meets world-class facilities.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="trainers.html">Trainers</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">More</h4>
+          <ul class="footer-links">
+            <li><a href="transformations.html">Transformations</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <div class="footer-contact-item">
+            <i class="fas fa-location-dot"></i>
+            <span>42 Fitness Avenue, Koregaon Park, Pune</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone"></i>
+            <span>+91 98765 43210</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>info@authoritygym.com</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 Authority Gym. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <div class="whatsapp-float">
+    <a href="https://wa.me/919876543210?text=Hi!%20I'm%20interested%20in%20joining%20Authority%20Gym." class="whatsapp-btn" target="_blank">
+      <div class="whatsapp-pulse"></div>
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- Back to Top -->
+  <button class="back-to-top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/phase2.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

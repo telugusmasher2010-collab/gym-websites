@@ -1,0 +1,14 @@
+{
+  "name": "authority-gym",
+  "version": "1.0.0",
+  "description": "Authority Gym — Premium Fitness Website with Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "better-sqlite3": "^11.0.0",
+    "pg": "^8.12.0"
+  }
+}

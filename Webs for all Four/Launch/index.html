@@ -1,0 +1,1033 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Iron Gym - Premier fitness center with state-of-the-art equipment, certified trainers, and personalized training programs. Join now for only ₹1,500/month!" />
+    <meta name="keywords" content="gym, fitness, workout, health, personal training, weight loss, muscle building, yoga, Hyderabad" />
+    <meta name="author" content="Iron Gym" />
+    <meta name="robots" content="index, follow" />
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Iron Gym - Your Fitness Journey Starts Here" />
+    <meta property="og:description" content="Join Iron Gym for just ₹1,500/month! Free trial available. State-of-the-art equipment & expert trainers." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200" />
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Iron Gym - Transform Your Body" />
+    <meta name="twitter:description" content="Join for ₹1,500/month! Free trial available." />
+    
+    <title>Iron Gym - Your Fitness Journey Starts Here</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Bebas+Neue&family=Inter:wght@400;700&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+      media="print"
+      onload="this.media='all'"
+    />
+    <link rel="stylesheet" href="stats-styles.css" />
+    <link rel="stylesheet" href="transformations.css" />
+    <link rel="stylesheet" href="calculator.css" />
+    <link rel="stylesheet" href="reviews.css" />
+    <link rel="stylesheet" href="booking.css">
+    <link rel="stylesheet" href="programs.css">
+    <link rel="stylesheet" href="blog.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  </head>
+  <body class="has-sticky-nav-offset">
+    <main>
+      <!-- Page Loader -->
+      <div class="page-loader">
+        <div class="loader"></div>
+      </div>
+
+    <!-- Sticky Scroll Navigation Bar -->
+    <nav class="scroll-nav">
+      <div class="scroll-nav-inner">
+        <div class="scroll-nav-logo">
+          <i class="fas fa-dumbbell"></i>
+          <span>IRON GYM</span>
+        </div>
+        <ul class="scroll-nav-links">
+          <li><a href="#about"><i class="fas fa-info-circle"></i><span>About</span></a></li>
+          <li><a href="#programs"><i class="fas fa-running"></i><span>Programs</span></a></li>
+          <li><a href="#trainers"><i class="fas fa-users"></i><span>Trainers</span></a></li>
+          <li><a href="#membership"><i class="fas fa-tags"></i><span>Pricing</span></a></li>
+          <li><a href="#contact"><i class="fas fa-envelope"></i><span>Contact</span></a></li>
+        </ul>
+        <a href="#membership" class="scroll-nav-cta">Join Now</a>
+      </div>
+    </nav>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919XXXXXXXXX" target="_blank" class="floating-whatsapp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <header class="hero-section" style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070') center/cover no-repeat;">
+      <!-- Morphing Background Shapes -->
+      <div class="morph-shape"></div>
+      <div class="morph-shape"></div>
+      <div class="morph-shape"></div>
+      <div class="container">
+        <nav class="navbar">
+          <div class="logo-placeholder"><a href="#"><span>IRON</span> GYM</a></div>
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#trainers">Trainers</a></li>
+            <li><a href="#membership">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+          </div>
+        </nav>
+        <div class="hero-content">
+          <h1 class="main-title">Lift Heavy.<br><span>Get Strong.</span></h1>
+          <p class="subheadline">No frills. No excuses. Just iron, sweat, and results. Join the hardest-working gym in town.</p>
+          <div class="hero-buttons">
+            <a href="#membership" class="btn btn-primary">Join Now</a>
+            <a href="#programs" class="btn btn-secondary">View Programs</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking-section section-padding section-background">
+      <div class="container">
+        <h2 class="section-title">Book Your Free Consultation</h2>
+        <div class="booking-container">
+          <div class="booking-info card">
+            <h3>Why Book a Consultation?</h3>
+            <ul class="booking-benefits">
+              <li><i class="fas fa-check"></i> Personalized Goal Analysis</li>
+              <li><i class="fas fa-check"></i> Current Fitness Assessment</li>
+              <li><i class="fas fa-check"></i> Customized Diet Roadmap</li>
+              <li><i class="fas fa-check"></i> Gym Facility Tour</li>
+            </ul>
+            <div class="booking-alert">
+              <i class="fas fa-clock"></i>
+              <span>Limited slots available for this week!</span>
+            </div>
+          </div>
+          <div class="booking-form-card card">
+            <form class="booking-form" id="main-booking-form">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label>Full Name</label>
+                  <input type="text" name="name" required placeholder="Enter your name">
+                </div>
+                <div class="form-group">
+                  <label>Phone Number</label>
+                  <input type="tel" name="phone" required placeholder="WhatsApp number">
+                </div>
+                <div class="form-group">
+                  <label>Preferred Date</label>
+                  <input type="date" name="date" required>
+                </div>
+                <div class="form-group">
+                  <label>Preferred Time</label>
+                  <select name="time">
+                    <option value="morning">Morning (6AM - 10AM)</option>
+                    <option value="afternoon">Afternoon (12PM - 4PM)</option>
+                    <option value="evening">Evening (5PM - 9PM)</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Fitness Goal</label>
+                <textarea name="goal" rows="3" placeholder="e.g. Weight loss, Muscle gain..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">Confirm Appointment</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BMI & Calorie Calculator Section -->
+    <section id="calculator" class="calculator-section section-padding">
+      <div class="container">
+        <h2 class="section-title">Fitness Assessment Tool</h2>
+        <div class="calc-grid">
+          <!-- BMI Calculator -->
+          <div class="calc-card card">
+            <div class="calc-header">
+              <i class="fas fa-weight"></i>
+              <h3>BMI Calculator</h3>
+            </div>
+            <div class="calc-form">
+              <div class="form-group">
+                <label>Height (cm)</label>
+                <input type="number" id="bmi-height" placeholder="e.g. 175">
+              </div>
+              <div class="form-group">
+                <label>Weight (kg)</label>
+                <input type="number" id="bmi-weight" placeholder="e.g. 70">
+              </div>
+              <button onclick="calculateBMI()" class="btn btn-primary">Calculate BMI</button>
+              <div id="bmi-result" class="calc-result hidden">
+                <span class="res-value">0</span>
+                <span class="res-text">Enter your details</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Calorie Calculator -->
+          <div class="calc-card card">
+            <div class="calc-header">
+              <i class="fas fa-fire"></i>
+              <h3>Calorie Needs</h3>
+            </div>
+            <div class="calc-form">
+              <div class="form-group">
+                <label>Age</label>
+                <input type="number" id="cal-age" placeholder="e.g. 25">
+              </div>
+              <div class="form-group">
+                <label>Activity Level</label>
+                <select id="cal-activity">
+                  <option value="1.2">Sedentary (Office job)</option>
+                  <option value="1.375">Lightly Active</option>
+                  <option value="1.55">Moderately Active</option>
+                  <option value="1.725">Very Active</option>
+                </select>
+              </div>
+              <button onclick="calculateCalories()" class="btn btn-primary">Calculate Calories</button>
+              <div id="cal-result" class="calc-result hidden">
+                <span class="res-value">0</span>
+                <span class="res-text">kcal / day</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Google Reviews Section -->
+    <section id="reviews" class="reviews-section section-padding">
+      <div class="container">
+        <h2 class="section-title">Trusted by Hundreds</h2>
+        <div class="reviews-grid">
+          <!-- Review 1 -->
+          <div class="review-card card">
+            <div class="review-header">
+              <div class="user-info">
+                <div class="user-avatar">RK</div>
+                <div class="user-details">
+                  <span class="user-name">Rohan Kumar</span>
+                  <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                  </div>
+                </div>
+              </div>
+              <i class="fab fa-google"></i>
+            </div>
+            <p class="review-text">"The best gym in Madhapur. State of the art equipment and the trainers are extremely professional. My weight loss journey has been amazing here!"</p>
+          </div>
+          <!-- Review 2 -->
+          <div class="review-card card">
+            <div class="review-header">
+              <div class="user-info">
+                <div class="user-avatar">SN</div>
+                <div class="user-details">
+                  <span class="user-name">Sanjana Nair</span>
+                  <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                  </div>
+                </div>
+              </div>
+              <i class="fab fa-google"></i>
+            </div>
+            <p class="review-text">"I love the group classes especially Zumba. The atmosphere is so energetic and motivating. Highly recommend for anyone starting their fitness journey."</p>
+          </div>
+          <!-- Review 3 -->
+          <div class="review-card card">
+            <div class="review-header">
+              <div class="user-info">
+                <div class="user-avatar">AS</div>
+                <div class="user-details">
+                  <span class="user-name">Amit Sharma</span>
+                  <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                  </div>
+                </div>
+              </div>
+              <i class="fab fa-google"></i>
+            </div>
+            <p class="review-text">"Excellent personal training. Rahul helped me increase my bench press by 20kg in just 3 months. The diet plan was perfectly tailored to my needs."</p>
+          </div>
+        </div>
+        <div class="google-badge">
+          <a href="https://google.com" target="_blank" class="btn btn-secondary">View All Google Reviews</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Counter Section -->
+    <section id="about" class="stats-section section-padding ">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item ">
+            <div class="stat-number" data-target="500">0</div>
+            <div class="stat-label">Happy Members</div>
+          </div>
+          <div class="stat-item ">
+            <div class="stat-number" data-target="5">0</div>
+            <div class="stat-label">Years of Excellence</div>
+          </div>
+          <div class="stat-item ">
+            <div class="stat-number" data-target="10">0</div>
+            <div class="stat-label">Expert Trainers</div>
+          </div>
+          <div class="stat-item ">
+            <div class="stat-number" data-target="50">0</div>
+            <div class="stat-label">Weekly Classes</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transformation Section -->
+    <section id="transformations" class="transformations-slider-section section-padding section-background">
+      <div class="container">
+        <h2 class="section-title">Real Results, Real People</h2>
+        <div class="transformation-slider-grid">
+          <!-- Transformation Card 1 -->
+          <div class="transformation-slider-card card">
+            <div class="comparison-slider">
+              <div class="image-container">
+                <img src="images/before1.jpg" alt="Before" class="img-before" loading="lazy" decoding="async">
+                <img src="images/after1.jpg" alt="After" class="img-after" loading="lazy" decoding="async">
+                <div class="slider-handle">
+                  <i class="fas fa-arrows-alt-h"></i>
+                </div>
+              </div>
+              <div class="label-before">Before</div>
+              <div class="label-after">After</div>
+            </div>
+            <div class="transformation-info">
+              <h4>Rahul's Journey</h4>
+              <p>Lost 15kg in 4 months with our custom diet and HIIT plan.</p>
+              <div class="trans-stats">
+                <span><strong>Weight:</strong> -15kg</span>
+                <span><strong>Muscle:</strong> +3kg</span>
+              </div>
+            </div>
+          </div>
+          <!-- Transformation Card 2 -->
+          <div class="transformation-slider-card card">
+            <div class="comparison-slider">
+              <div class="image-container">
+                <img src="images/before2.jpg" alt="Before" class="img-before" loading="lazy" decoding="async">
+                <img src="images/after2.jpg" alt="After" class="img-after" loading="lazy" decoding="async">
+                <div class="slider-handle">
+                  <i class="fas fa-arrows-alt-h"></i>
+                </div>
+              </div>
+              <div class="label-before">Before</div>
+              <div class="label-after">After</div>
+            </div>
+            <div class="transformation-info">
+              <h4>Sanjana's Strength</h4>
+              <p>Toned her entire body and increased flexibility significantly.</p>
+              <div class="trans-stats">
+                <span><strong>Belly Fat:</strong> -5"</span>
+                <span><strong>Energy:</strong> High</span>
+              </div>
+            </div>
+          </div>
+          <!-- Transformation Card 3 -->
+          <div class="transformation-slider-card card">
+            <div class="comparison-slider">
+              <div class="image-container">
+                <img src="images/before3.jpg" alt="Before" class="img-before" loading="lazy" decoding="async">
+                <img src="images/after3.jpg" alt="After" class="img-after" loading="lazy" decoding="async">
+                <div class="slider-handle">
+                  <i class="fas fa-arrows-alt-h"></i>
+                </div>
+              </div>
+              <div class="label-before">Before</div>
+              <div class="label-after">After</div>
+            </div>
+            <div class="transformation-info">
+              <h4>Vikram's Bulk</h4>
+              <p>Gained 10kg of lean muscle mass through focused strength training.</p>
+              <div class="trans-stats">
+                <span><strong>Muscle:</strong> +10kg</span>
+                <span><strong>Strength:</strong> 2x</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="programs-section section-padding section-background">
+      <div class="container">
+        <h2 class="section-title">Our Training Programs</h2>
+        <div class="program-cards-grid">
+          <div class="program-card card scroll-reveal" onclick="openProgramModal('strength')">
+            <div class="card-icon"><i class="fas fa-dumbbell"></i></div>
+            <h3>Strength Training</h3>
+            <p>Build muscle and increase power with our fully equipped weight zone.</p>
+            <span class="learn-more">Learn More <i class="fas fa-arrow-right"></i></span>
+          </div>
+          <div class="program-card card scroll-reveal" onclick="openProgramModal('cardio')">
+            <div class="card-icon"><i class="fas fa-heartbeat"></i></div>
+            <h3>Cardio Blast</h3>
+            <p>Burn calories fast with treadmills, cycles, and rowing machines.</p>
+            <span class="learn-more">Learn More <i class="fas fa-arrow-right"></i></span>
+          </div>
+          <div class="program-card card scroll-reveal" onclick="openProgramModal('yoga')">
+            <div class="card-icon"><i class="fas fa-spa"></i></div>
+            <h3>Yoga & Flexibility</h3>
+            <p>Improve balance, flexibility, and mental clarity with yoga sessions.</p>
+            <span class="learn-more">Learn More <i class="fas fa-arrow-right"></i></span>
+          </div>
+          <div class="program-card card scroll-reveal" onclick="openProgramModal('hiit')">
+            <div class="card-icon"><i class="fas fa-fire-alt"></i></div>
+            <h3>HIIT Classes</h3>
+            <p>High-intensity interval training for maximum fat burn.</p>
+            <span class="learn-more">Learn More <i class="fas fa-arrow-right"></i></span>
+          </div>
+          <div class="program-card card scroll-reveal" onclick="openProgramModal('personal')">
+            <div class="card-icon"><i class="fas fa-person-walking"></i></div>
+            <h3>Personal Training</h3>
+            <p>One-on-one sessions with certified fitness trainers.</p>
+            <span class="learn-more">Learn More <i class="fas fa-arrow-right"></i></span>
+          </div>
+          <div class="program-card card scroll-reveal" onclick="openProgramModal('zumba')">
+            <div class="card-icon"><i class="fas fa-music"></i></div>
+            <h3>Zumba & Dance</h3>
+            <p>Fun dance fitness classes that make working out enjoyable.</p>
+            <span class="learn-more">Learn More <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Program Detailed Modal -->
+    <div id="program-modal" class="popup-overlay hidden">
+      <div class="popup-content card program-detail-modal">
+        <button class="popup-close" onclick="closeProgramModal()">&times;</button>
+        <div id="program-detail-content">
+          <!-- Content injected by JS -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Video Section -->
+    <section class="video-section section-padding ">
+      <div class="container">
+        <h2 class="section-title">See Our Gym in Action</h2>
+        <div class="video-wrapper">
+          <div class="video-placeholder">
+            <i class="fas fa-play-circle"></i>
+            <p>Watch Our Tour</p>
+          </div>
+        </div>
+        <div class="trust-badges" style="margin-top: 50px;">
+          <div class="trust-badge">
+            <i class="fas fa-check-circle"></i>
+            <span>500+ Transformations</span>
+          </div>
+           <div class="trust-badge">
+             <i class="fas fa-award"></i>
+             <span>Award Winning</span>
+           </div>
+         </div>
+       </div>
+     </div>
+   </section>
+
+
+      <!-- Trainers Section -->
+      <section
+        id="trainers"
+        class="trainers-section section-padding "
+      >
+        <div class="container">
+          <h2 class="section-title">Meet Our Expert Trainers</h2>
+          <div class="trainer-cards-grid">
+            <div class="trainer-card card ">
+              <div class="trainer-photo-placeholder"></div>
+              <h3>Rahul Sharma</h3>
+              <p>Strength & Conditioning Coach</p>
+            </div>
+            <div class="trainer-card card ">
+              <div class="trainer-photo-placeholder"></div>
+              <h3>Priya Reddy</h3>
+              <p>Yoga & Pilates Instructor</p>
+            </div>
+            <div class="trainer-card card ">
+              <div class="trainer-photo-placeholder"></div>
+              <h3>Amit Singh</h3>
+              <p>Weight Loss Specialist</p>
+            </div>
+            <div class="trainer-card card ">
+              <div class="trainer-photo-placeholder"></div>
+              <h3>Deepika Gupta</h3>
+              <p>Group Fitness & Zumba Trainer</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Class Schedule Section -->
+      <section
+        id="schedule"
+        class="schedule-section section-padding section-background "
+      >
+        <div class="container">
+          <h2 class="section-title">Weekly Class Schedule</h2>
+          <div class="schedule-table-wrapper card ">
+            <table>
+              <thead>
+                <tr>
+                  <th>Day</th>
+                  <th>Class</th>
+                  <th>Time</th>
+                  <th>Trainer</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Monday</td>
+                  <td>Strength Training</td>
+                  <td>6:00 AM - 7:00 AM</td>
+                  <td>Rahul</td>
+                </tr>
+                <tr>
+                  <td>Tuesday</td>
+                  <td>HIIT (High-Intensity Interval Training)</td>
+                  <td>7:30 PM - 8:30 PM</td>
+                  <td>Deepika</td>
+                </tr>
+                <tr>
+                  <td>Wednesday</td>
+                  <td>Yoga & Meditation</td>
+                  <td>6:30 AM - 7:30 AM</td>
+                  <td>Priya</td>
+                </tr>
+                <tr>
+                  <td>Thursday</td>
+                  <td>Cardio Blast</td>
+                  <td>6:00 PM - 7:00 PM</td>
+                  <td>Amit</td>
+                </tr>
+                <tr>
+                  <td>Friday</td>
+                  <td>Cross Training</td>
+                  <td>7:00 AM - 8:00 AM</td>
+                  <td>Rahul</td>
+                </tr>
+                <tr>
+                  <td>Saturday</td>
+                  <td>Zumba Dance Fitness</td>
+                  <td>9:00 AM - 10:00 AM</td>
+                  <td>Deepika</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Membership Pricing Section -->
+      <section
+        id="membership"
+        class="pricing-section section-padding "
+      >
+        <div class="container">
+          <h2 class="section-title">Membership Plans</h2>
+          <div class="pricing-cards-grid">
+            <div class="pricing-card card  ">
+              <h3>Basic Plan</h3>
+              <p class="price">₹1500<small>/- per month</small></p>
+              <ul>
+                <li>Access to Gym Floor</li>
+                <li>Basic Equipment Usage</li>
+                <li>Locker Facilities</li>
+              </ul>
+              <a href="#" class="btn btn-primary">Choose Plan</a>
+            </div>
+            <div class="pricing-card card featured  ">
+              <h3>Standard Plan</h3>
+              <p class="price">₹2500<small>/- per month</small></p>
+              <ul style="display: block;">
+                <li style="display: block;">All Basic Plan Features</li>
+                <li style="display: block;">Access to Group Classes</li>
+                <li style="display: block;">Personalized Diet Tips</li>
+                <li style="display: block;">Fitness Assessment</li>
+              </ul>
+              <a href="#" class="btn btn-primary">Choose Plan</a>
+            </div>
+            <div class="pricing-card card  ">
+              <h3>Premium Plan</h3>
+              <p class="price">₹3500<small>/- per month</small></p>
+              <ul>
+                <li>All Standard Plan Features</li>
+                <li>2 Personal Training Sessions/Month</li>
+                <li>Advanced Equipment Access</li>
+                <li>Priority Booking for Classes</li>
+              </ul>
+              <a href="#" class="btn btn-primary">Choose Plan</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery Section -->
+      <section
+        id="gallery"
+        class="gallery-section section-padding section-background "
+      >
+        <div class="container">
+          <h2 class="section-title">Our Gym Gallery</h2>
+          <div class="modern-gallery-grid">
+            <!-- First Row: Large Images -->
+            <div class="gallery-card large ">
+                <img
+                  src="images/gym-equipment.jpg"
+                  alt="Gym Equipment"
+                  loading="lazy"
+                  decoding="async"
+                />
+
+            </div>
+            <div class="gallery-card large ">
+                <img
+                  src="images/gym-treadmill.jpg"
+                  alt="Gym Treadmill"
+                  loading="lazy"
+                  decoding="async"
+                />
+
+            </div>
+            <!-- Second Row: Smaller Images -->
+            <div class="gallery-card small ">
+                <img
+                  src="./images/gym-trainer-1.jpg"
+                  alt="Expert Trainer 1"
+                  loading="lazy"
+                  decoding="async"
+                />
+
+            </div>
+            <div class="gallery-card small ">
+                <img
+                  src="./images/gym-trainer-2.jpg"
+                  alt="Expert Trainer 2"
+                  loading="lazy"
+                  decoding="async"
+                />
+
+            </div>
+            <div class="gallery-card small ">
+                <img
+                  src="./images/gym-trainer-3.jpg"
+                  alt="Expert Trainer 3"
+                  loading="lazy"
+                  decoding="async"
+                />
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials Section -->
+      <section
+        id="testimonials"
+        class="testimonials-section section-padding "
+      >
+        <div class="container">
+          <h2 class="section-title">What Our Members Say</h2>
+          <div class="testimonial-cards-grid">
+            <div class="testimonial-card card ">
+              <p>
+                "Iron Gym has transformed my fitness journey! The trainers are
+                incredibly supportive, and the atmosphere is always motivating.
+                Highly recommended!"
+              </p>
+              <h4>- Rohan Patel</h4>
+            </div>
+            <div class="testimonial-card card ">
+              <p>
+                "I love the variety of classes and the state-of-the-art
+                equipment. It's more than just a gym; it's a community that
+                pushes you to be your best."
+              </p>
+              <h4>- Sanjana Rao</h4>
+            </div>
+            <div class="testimonial-card card ">
+              <p>
+                "Great trainers and an amazing environment. I've seen incredible
+                results since joining. Best gym in Hyderabad!"
+              </p>
+              <h4>- Vikram Singh</h4>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Member Goals / Transformations Section -->
+      <section class="transformations-section section-padding ">
+        <div class="container">
+          <h2 class="section-title">Member Success Stories</h2>
+          <div class="transformations-grid">
+            <div class="transformation-card card">
+              <div class="trans-icon"><i class="fas fa-burn"></i></div>
+              <h3>Weight Loss</h3>
+              <p class="trans-number">500+ kg</p>
+              <p class="trans-desc">Total weight transformed by our members</p>
+            </div>
+            <div class="transformation-card card">
+              <div class="trans-icon"><i class="fas fa-dumbbell"></i></div>
+              <h3>Muscle Gain</h3>
+              <p class="trans-number">200+ kg</p>
+              <p class="trans-desc">Combined muscle mass gained</p>
+            </div>
+            <div class="transformation-card card">
+              <div class="trans-icon"><i class="fas fa-heartbeat"></i></div>
+              <h3>Health Improvement</h3>
+              <p class="trans-number">85%</p>
+              <p class="trans-desc">Members achieved health goals</p>
+            </div>
+            <div class="transformation-card card">
+              <div class="trans-icon"><i class="fas fa-trophy"></i></div>
+              <h3>Competitions Won</h3>
+              <p class="trans-number">15+</p>
+              <p class="trans-desc">Members won bodybuilding competitions</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="blog" class="blog-section section-padding">
+      <div class="container">
+        <h2 class="section-title">Fitness Insights & Tips</h2>
+        <p class="section-subtitle" style="text-align: center; color: #aaa; margin-bottom: 40px;">Expert advice to help you stay motivated and reach your peak potential.</p>
+        <div class="blog-grid">
+          <!-- Blog Post 1 -->
+          <div class="blog-card card scroll-reveal">
+            <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1571019613454-1C85a6759A6d?w=600')">
+              <span class="blog-category">Nutrition</span>
+            </div>
+            <div class="blog-content">
+              <h3 class="blog-title">The Ultimate Protein Guide for Muscle Growth</h3>
+              <p class="blog-excerpt">Discover the best protein sources and the optimal timing for consumption to maximize muscle synthesis...</p>
+              <div class="blog-meta">
+                <span><i class="far fa-calendar-alt"></i> May 10, 2024</span>
+                <span><i class="far fa-user"></i> Coach Rahul</span>
+              </div>
+              <a href="#" class="read-article">Read Full Article <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <!-- Blog Post 2 -->
+          <div class="blog-card card scroll-reveal">
+            <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1517836357463-d57de407da85?w=600')">
+              <span class="blog-category">Workout</span>
+            </div>
+            <div class="blog-content">
+              <h3 class="blog-title">5 Common Mistakes in Bench Press (And How to Fix Them)</h3>
+              <p class="blog-excerpt">Stop hitting plateaus. Learn the correct form to increase your strength and avoid shoulder injuries...</p>
+              <div class="blog-meta">
+                <span><i class="far fa-calendar-alt"></i> May 12, 2024</span>
+                <span><i class="far fa-user"></i> Coach Amit</span>
+              </div>
+              <a href="#" class="read-article">Read Full Article <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <!-- Blog Post 3 -->
+          <div class="blog-card card scroll-reveal">
+            <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1544367567-40ddaa5aee4e?w=600')">
+              <span class="blog-category">Mindset</span>
+            </div>
+            <div class="blog-content">
+              <h3 class="blog-title">Overcoming Gym Anxiety: A Beginner's Guide</h3>
+              <p class="blog-excerpt">Feeling intimidated by the gym? Here are 6 practical tips to build confidence and start your journey...</p>
+              <div class="blog-meta">
+                <span><i class="far fa-calendar-alt"></i> May 15, 2024</span>
+                <span><i class="far fa-user"></i> Coach Priya</span>
+              </div>
+              <a href="#" class="read-article">Read Full Article <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action Section -->
+      <section class="cta-section section-padding ">
+        <div class="container">
+          <div class="cta-content">
+            <h2 class="section-title">Ready to Transform Your Body?</h2>
+            <p>
+              Take the first step towards a healthier, stronger you today. Join
+              our community and achieve your fitness goals with expert guidance.
+            </p>
+            <a href="#membership" class="btn btn-primary">Join Now</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section class="faq-section section-padding ">
+        <div class="container">
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <div class="faq-grid">
+            <div class="faq-item card">
+              <h3 class="faq-question"><i class="fas fa-question-circle"></i> What are your gym's operating hours?</h3>
+              <p class="faq-answer">We are open 24/7 for convenience. Group classes run from 6 AM to 9 PM, with personal training available throughout the day.</p>
+            </div>
+            <div class="faq-item card">
+              <h3 class="faq-question"><i class="fas fa-question-circle"></i> Do you offer a free trial?</h3>
+              <p class="faq-answer">Yes! We offer a 1-day free trial so you can experience our facilities, equipment, and trainers before committing.</p>
+            </div>
+            <div class="faq-item card">
+              <h3 class="faq-question"><i class="fas fa-question-circle"></i> What should I bring for my first visit?</h3>
+              <p class="faq-answer">Just bring comfortable workout clothes and sports shoes. We provide towels, lockers, and shower facilities. A valid ID is required for registration.</p>
+            </div>
+            <div class="faq-item card">
+              <h3 class="faq-question"><i class="fas fa-question-circle"></i> Can I pause or freeze my membership?</h3>
+              <p class="faq-answer">Absolutely! We allow up to 30 days freeze per year for vacations or injuries. Just inform us in advance.</p>
+            </div>
+            <div class="faq-item card">
+              <h3 class="faq-question"><i class="fas fa-question-circle"></i> Do you provide personalized training plans?</h3>
+              <p class="faq-answer">Yes! Our certified trainers create customized workout and nutrition plans tailored to your specific goals.</p>
+            </div>
+            <div class="faq-item card">
+              <h3 class="faq-question"><i class="fas fa-question-circle"></i> Is there parking available?</h3>
+              <p class="faq-answer">Yes, we have FREE parking available for all our members. The parking area is secure and under CCTV surveillance.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section
+        id="contact"
+        class="contact-section section-padding section-background "
+      >
+        <div class="container">
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="contact-grid">
+            <div class="contact-info card ">
+              <h3>Contact Details</h3>
+              <p>
+                <i class="fas fa-phone-alt"></i> Phone:
+                <a href="tel:+919XXXXXXXXX">+91 9XXXXXXXXX</a>
+              </p>
+              <p>
+                <i class="fab fa-whatsapp"></i> WhatsApp:
+                <a href="https://wa.me/919XXXXXXXXX" target="_blank"
+                  >Chat with us</a
+                >
+              </p>
+              <p>
+                <i class="fab fa-instagram"></i> Instagram:
+                <a href="https://instagram.com/irongym" target="_blank"
+                  >@irongym</a
+                >
+              </p>
+              <p>
+                <i class="fas fa-map-marker-alt"></i> Address: Iron Gym,
+                Madhapur, Hyderabad, Telangana, India
+              </p>
+              <div class="social-icons">
+                <a href="tel:+919XXXXXXXXX" aria-label="Call Gym"
+                  ><i class="fas fa-phone-alt"></i
+                ></a>
+                <a
+                  href="https://wa.me/919XXXXXXXXX"
+                  target="_blank"
+                  aria-label="WhatsApp"
+                  ><i class="fab fa-whatsapp"></i
+                ></a>
+                <a
+                  href="https://instagram.com/irongym"
+                  target="_blank"
+                  aria-label="Instagram"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a
+                  href="https://www.google.com/maps/search/Iron+Gym+Madhapur+Hyderabad"
+                  target="_blank"
+                  aria-label="Location"
+                  ><i class="fas fa-map-marker-alt"></i
+                ></a>
+              </div>
+            </div>
+            <div class="contact-form-wrapper card ">
+              <h3>Send Us a Message</h3>
+              <form class="contact-form">
+                <div class="form-group">
+                  <label for="name">Name</label>
+                  <input type="text" id="name" name="name" required />
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone Number</label>
+                  <input type="tel" id="phone" name="phone" required />
+                </div>
+                <div class="form-group">
+                  <label for="message">Message</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    required
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">
+                  Send Message
+                </button>
+              </form>
+            </div>
+            <div class="google-map-placeholder card ">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15228.43572837424!2d78.38407985!3d17.44754895!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3 Hyderabad%2C+Telangana%2C+India!5e0!3m2!1sen!2sin!4v1678888888888!5m2!1sen!2sin"
+                width="100%"
+                height="300"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+</section>
+
+      <!-- Lead Capture Popup -->
+      <div id="lead-popup" class="popup-overlay hidden">
+        <div class="popup-content card">
+          <button class="popup-close" onclick="closePopup('lead-popup')">&times;</button>
+          <h3>Start Your Transformation Today!</h3>
+          <p>Get a <strong>FREE fitness consultation</strong> worth ₹500 - Completely FREE</p>
+          <form class="lead-form" onsubmit="submitLeadForm(event, 'consultation')">
+            <input type="text" name="name" placeholder="Your Name" required />
+            <input type="tel" name="phone" placeholder="Phone Number" required />
+            <input type="text" name="goal" placeholder="Your Fitness Goal" />
+            <button type="submit" class="btn btn-primary">Book FREE Consultation</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Free Trial Modal -->
+      <div id="trial-popup" class="popup-overlay hidden">
+        <div class="popup-content card">
+          <button class="popup-close" onclick="closePopup('trial-popup')">&times;</button>
+          <h3>Claim Your FREE Trial!</h3>
+          <p>Experience our gym for <strong>1 DAY absolutely FREE</strong></p>
+          <form class="lead-form" onsubmit="submitLeadForm(event, 'trial')">
+            <input type="text" name="name" placeholder="Your Name" required />
+            <input type="tel" name="phone" placeholder="Phone Number" required />
+            <input type="email" name="email" placeholder="Email (Optional)" />
+            <button type="submit" class="btn btn-primary">Claim Free Trial</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Quick Quote Modal -->
+      <div id="quote-popup" class="popup-overlay hidden">
+        <div class="popup-content card">
+          <button class="popup-close" onclick="closePopup('quote-popup')">&times;</button>
+          <h3>Get Customized Pricing</h3>
+          <p>We'll help you find the perfect plan for your goals</p>
+          <form class="lead-form" onsubmit="submitLeadForm(event, 'quote')">
+            <input type="text" name="name" placeholder="Your Name" required />
+            <input type="tel" name="phone" placeholder="Phone Number" required />
+            <select name="preference">
+              <option value="">I'm interested in...</option>
+              <option value="weight-loss">Weight Loss</option>
+              <option value="muscle">Muscle Building</option>
+              <option value="general">General Fitness</option>
+              <option value="sports">Sports Training</option>
+            </select>
+            <button type="submit" class="btn btn-primary">Request Quote</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Exit Intent Popup -->
+      <div id="exit-popup" class="popup-overlay hidden">
+        <div class="popup-content card exit-popup">
+          <button class="popup-close" onclick="closePopup('exit-popup')">&times;</button>
+          <div class="exit-icon">🏃‍♂️</div>
+          <h3>Wait! Before You Go...</h3>
+          <p class="exit-subtitle">Get <strong>₹500 OFF</strong> your first month membership!</p>
+          <form class="lead-form" onsubmit="submitLeadForm(event, 'exit')">
+            <input type="text" name="name" placeholder="Your Name" required />
+            <input type="tel" name="phone" placeholder="Phone Number" required />
+            <input type="text" name="goal" placeholder="Your Fitness Goal" />
+            <button type="submit" class="btn btn-primary">Claim ₹500 OFF</button>
+          </form>
+          <p class="no-spam"><small>🔒 No spam. We only message on WhatsApp.</small></p>
+        </div>
+      </div>
+
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">IRON GYM</div>
+          <!-- Gym logo placeholder -->
+          <p>
+            <strong>Phone:</strong>
+            <a href="tel:+919XXXXXXXXX">+91 9XXXXXXXXX</a>
+          </p>
+          <p>
+            <strong>Instagram:</strong>
+            <a href="https://instagram.com/irongym" target="_blank">@irongym</a>
+          </p>
+          <p>
+            <strong>Address:</strong> Iron Gym, Madhapur, Hyderabad, Telangana,
+            India
+          </p>
+          <div class="footer-social-icons">
+            <a href="tel:+919XXXXXXXXX" aria-label="Call Gym"
+              ><i class="fas fa-phone-alt"></i
+            ></a>
+            <a
+              href="https://wa.me/919XXXXXXXXX"
+              target="_blank"
+              aria-label="WhatsApp"
+              ><i class="fab fa-whatsapp"></i
+            ></a>
+            <a
+              href="https://instagram.com/irongym"
+              target="_blank"
+              aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a
+              href="https://www.google.com/maps/search/Iron+Gym+Madhapur+Hyderabad"
+              target="_blank"
+              aria-label="Location"
+              ><i class="fas fa-map-marker-alt"></i
+            ></a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 Iron Gym India. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

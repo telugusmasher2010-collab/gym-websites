@@ -1,0 +1,12 @@
+{
+  "name": "launch-gym",
+  "version": "1.0.0",
+  "description": "Launch Gym - Old School Iron Theme",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
