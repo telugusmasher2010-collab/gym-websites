@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reviews — Authority Gym</title>
+  <meta name="description" content="Real reviews from real Authority Gym members. See what our community has to say about their fitness transformation journey.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#9813;</text></svg>">
+  <style>
+    .rating-summary {
+      text-align: center;
+      padding: 60px 20px;
+      background: var(--bg-secondary, #111111);
+      border: 1px solid rgba(212, 175, 55, 0.15);
+      border-radius: 16px;
+      margin-bottom: 60px;
+    }
+    .rating-big {
+      font-family: 'Oswald', sans-serif;
+      font-size: 5rem;
+      font-weight: 700;
+      color: #D4AF37;
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+    .rating-stars-big {
+      font-size: 1.8rem;
+      color: #D4AF37;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+    }
+    .rating-count {
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      color: #999;
+    }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 30px;
+      margin-bottom: 60px;
+    }
+    .testimonial-card {
+      background: var(--bg-secondary, #111111);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 12px;
+      padding: 32px;
+      transition: border-color 0.3s, transform 0.3s;
+    }
+    .testimonial-card:hover {
+      border-color: rgba(212, 175, 55, 0.3);
+      transform: translateY(-4px);
+    }
+    .testimonial-stars {
+      display: flex;
+      gap: 4px;
+      margin-bottom: 18px;
+    }
+    .testimonial-stars i {
+      color: #D4AF37;
+      font-size: 1rem;
+    }
+    .testimonial-text {
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      line-height: 1.7;
+      color: #cccccc;
+      margin-bottom: 24px;
+      font-style: italic;
+    }
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .testimonial-avatar {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #D4AF37, #00D4FF);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: #0A0A0A;
+      flex-shrink: 0;
+    }
+    .testimonial-name {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 600;
+      font-size: 1.05rem;
+      color: #ffffff;
+    }
+    .testimonial-date {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.85rem;
+      color: #777;
+      margin-top: 2px;
+    }
+    @media (max-width: 768px) {
+      .testimonials-grid {
+        grid-template-columns: 1fr;
+      }
+      .rating-big {
+        font-size: 3.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-transition"></div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress"></div>
+
+  <!-- Loader -->
+  <div class="loader">
+    <div class="loader-spinner"></div>
+    <div class="loader-text">Authority</div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container-wide">
+      <a href="index.html" class="nav-logo">A<span>uthority</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="programs.html">Programs</a>
+        <a href="trainers.html">Trainers</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="transformations.html">Results</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="blog.html">Blog</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="reviews.html" class="active">Reviews</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Join Now</a>
+      </div>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="programs.html">Programs</a>
+    <a href="trainers.html">Trainers</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="transformations.html">Results</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="blog.html">Blog</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="btn btn-primary">Join Now</a>
+  </div>
+
+  <!-- Page Hero -->
+  <section class="hero" style="min-height:45vh;">
+    <div class="hero-bg" style="background:#0A0A0A;"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content" style="text-align:center;">
+      <h1 class="hero-title" style="font-size:3rem;">What Members <span class="highlight">Say</span></h1>
+      <p class="hero-subtitle" style="max-width:600px;margin:0 auto;">Real reviews from real members. No filters, no fakes.</p>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section class="section">
+    <div class="container">
+
+      <!-- Rating Summary -->
+      <div class="rating-summary reveal">
+        <div class="rating-big">4.9</div>
+        <div class="rating-stars-big">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <div class="rating-count">Based on 200+ reviews</div>
+      </div>
+
+      <!-- Testimonials Grid -->
+      <div class="testimonials-grid">
+
+        <!-- Review 1 -->
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"Authority completely changed my approach to fitness. The trainers here don't just guide — they transform you. I've been to many gyms, but nothing comes close."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">VM</div>
+            <div>
+              <div class="testimonial-name">Vikram Mehta</div>
+              <div class="testimonial-date">2 weeks ago</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"Best gym in Pune, hands down. The equipment, the atmosphere, the coaching — everything is world-class. Worth every rupee."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SP</div>
+            <div>
+              <div class="testimonial-name">Sneha Patel</div>
+              <div class="testimonial-date">1 month ago</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"Lost 18 kg in 6 months with their fat loss program. The nutrition coaching was a game-changer for me."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AD</div>
+            <div>
+              <div class="testimonial-name">Amit Deshmukh</div>
+              <div class="testimonial-date">3 weeks ago</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 4 -->
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"The yoga sessions here are incredible. Priya's teaching style is gentle yet transformative. I feel like a new person."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">RJ</div>
+            <div>
+              <div class="testimonial-name">Riya Joshi</div>
+              <div class="testimonial-date">1 week ago</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 5 -->
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"As a competitive athlete, I needed serious coaching. The CrossFit program here prepared me for nationals."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">KB</div>
+            <div>
+              <div class="testimonial-name">Karan Bhatt</div>
+              <div class="testimonial-date">2 months ago</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 6 -->
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"Worth every rupee. The Elite membership pays for itself with the quality of personal training you get."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MR</div>
+            <div>
+              <div class="testimonial-name">Meera Reddy</div>
+              <div class="testimonial-date">1 month ago</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <h2 class="cta-title">Ready to Write Your Own <span class="text-gold">Success Story</span>?</h2>
+      <p class="cta-text">Your first session is on us. Walk in, experience Authority, and see why our members rave about us.</p>
+      <div class="hero-buttons">
+        <a href="contact.html" class="btn btn-primary btn-lg">Claim Free Trial</a>
+        <a href="pricing.html" class="btn btn-secondary btn-lg">View Plans</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container-wide">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">A<span>uthority</span></div>
+          <p class="footer-tagline">The gold standard in fitness excellence. Where elite coaching meets world-class facilities.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="trainers.html">Trainers</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">More</h4>
+          <ul class="footer-links">
+            <li><a href="transformations.html">Transformations</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <div class="footer-contact-item">
+            <i class="fas fa-location-dot"></i>
+            <span>42 Fitness Avenue, Koregaon Park, Pune</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone"></i>
+            <span>+91 98765 43210</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>info@authoritygym.com</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 Authority Gym. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <div class="whatsapp-float">
+    <a href="https://wa.me/919876543210?text=Hi!%20I'm%20interested%20in%20joining%20Authority%20Gym." class="whatsapp-btn" target="_blank">
+      <div class="whatsapp-pulse"></div>
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- Back to Top -->
+  <button class="back-to-top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/phase2.js"></script>
+  <script src="assets/js/script.js"></script>
+
+<script>
+// DEMO MODE - Static hosting, no backend
+// Forms show success message locally instead of hitting dead API
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('form').forEach(function(form) {
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      var btn = form.querySelector('button[type="submit"], input[type="submit"]');
+      if (btn) { btn.disabled = true; btn.textContent = 'Sending...'; }
+      setTimeout(function() {
+        var msg = document.createElement('div');
+        msg.style.cssText = 'position:fixed;bottom:30px;right:30px;background:#22c55e;color:white;padding:16px 24px;border-radius:8px;font-weight:600;z-index:99999;box-shadow:0 4px 20px rgba(0,0,0,0.3);animation:fadeIn 0.3s;';
+        msg.textContent = '✓ Thank you! We will contact you soon.';
+        document.body.appendChild(msg);
+        setTimeout(function() { msg.remove(); }, 4000);
+        form.reset();
+        if (btn) { btn.disabled = false; btn.textContent = 'Send Message'; }
+      }, 800);
+    });
+  });
+});
+</script>
+<style>
+@keyframes fadeIn { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+</style>
+
+</body>
+</html>

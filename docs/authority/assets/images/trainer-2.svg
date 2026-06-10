@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a1510"/>
+      <stop offset="100%" style="stop-color:#0a0a0a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <circle cx="300" cy="320" r="80" fill="none" stroke="#00D4FF" stroke-width="2" opacity="0.3"/>
+  <text x="300" y="340" text-anchor="middle" font-family="Oswald,sans-serif" font-size="60" fill="#00D4FF" opacity="0.4">PS</text>
+  <text x="300" y="500" text-anchor="middle" font-family="Oswald,sans-serif" font-size="28" fill="#fff" letter-spacing="3">PRIYA SHARMA</text>
+  <text x="300" y="540" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" fill="#00D4FF" letter-spacing="2">YOGA &amp; WELLNESS LEAD</text>
+</svg>

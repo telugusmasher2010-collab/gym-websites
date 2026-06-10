@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#0a1515"/><stop offset="100%" style="stop-color:#0a0a0a"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <path d="M400 200 L420 240 L460 240 L430 265 L440 305 L400 280 L360 305 L370 265 L340 240 L380 240 Z" fill="none" stroke="#00D4FF" stroke-width="2" opacity="0.3"/>
+  <text x="400" y="380" text-anchor="middle" font-family="Oswald,sans-serif" font-size="36" fill="#00D4FF" opacity="0.4" letter-spacing="5">CARDIO</text>
+  <text x="400" y="420" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" fill="#666" letter-spacing="3">PROGRAM IMAGE</text>
+</svg>

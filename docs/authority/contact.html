@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Authority Gym</title>
+  <meta name="description" content="Get in touch with Authority Gym. Questions about membership, programs, or anything else? We'd love to hear from you.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#9813;</text></svg>">
+  <style>
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+    .contact-form {
+      background: var(--bg-secondary, #111111);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 12px;
+      padding: 40px;
+    }
+    .contact-form-group {
+      margin-bottom: 22px;
+    }
+    .contact-form-group label {
+      display: block;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 500;
+      font-size: 0.95rem;
+      color: #D4AF37;
+      margin-bottom: 8px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+    .contact-form-group input,
+    .contact-form-group select,
+    .contact-form-group textarea {
+      width: 100%;
+      padding: 14px 18px;
+      background: var(--bg-primary, #0A0A0A);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 8px;
+      color: #ffffff;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.95rem;
+      transition: border-color 0.3s;
+      outline: none;
+      box-sizing: border-box;
+    }
+    .contact-form-group input:focus,
+    .contact-form-group select:focus,
+    .contact-form-group textarea:focus {
+      border-color: #D4AF37;
+    }
+    .contact-form-group select {
+      appearance: none;
+      -webkit-appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23999' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 16px center;
+      cursor: pointer;
+    }
+    .contact-form-group select option {
+      background: #111111;
+      color: #ffffff;
+    }
+    .contact-form-group textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+    .contact-form .btn {
+      width: 100%;
+      margin-top: 10px;
+    }
+    .contact-info-card {
+      background: var(--bg-secondary, #111111);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 12px;
+      padding: 36px;
+      margin-bottom: 30px;
+    }
+    .contact-info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      padding: 18px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+    .contact-info-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .contact-info-item:first-child {
+      padding-top: 0;
+    }
+    .contact-info-item i {
+      color: #D4AF37;
+      font-size: 1.2rem;
+      margin-top: 3px;
+      flex-shrink: 0;
+      width: 24px;
+      text-align: center;
+    }
+    .contact-info-item h4 {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 600;
+      font-size: 1rem;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+    .contact-info-item p {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.9rem;
+      color: #aaaaaa;
+      line-height: 1.5;
+      margin: 0;
+    }
+    .hours-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 30px;
+    }
+    .hours-item {
+      background: var(--bg-secondary, #111111);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 12px;
+      padding: 24px 20px;
+      text-align: center;
+      transition: border-color 0.3s;
+    }
+    .hours-item:hover {
+      border-color: rgba(212, 175, 55, 0.3);
+    }
+    .hours-item h4 {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 600;
+      font-size: 1rem;
+      color: #D4AF37;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .hours-item p {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.9rem;
+      color: #cccccc;
+      margin: 0;
+    }
+    .contact-map {
+      width: 100%;
+      height: 300px;
+      border: none;
+      border-radius: 12px;
+      filter: grayscale(0.6) brightness(0.8);
+      transition: filter 0.3s;
+    }
+    .contact-map:hover {
+      filter: grayscale(0) brightness(1);
+    }
+    .social-links-section {
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .social-links-section h3 {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 600;
+      font-size: 1.4rem;
+      color: #ffffff;
+      margin-bottom: 20px;
+    }
+    .social-links-grid {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .social-link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 28px;
+      background: var(--bg-secondary, #111111);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 10px;
+      color: #cccccc;
+      text-decoration: none;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.95rem;
+      transition: border-color 0.3s, color 0.3s;
+    }
+    .social-link:hover {
+      border-color: #D4AF37;
+      color: #D4AF37;
+    }
+    .social-link i {
+      font-size: 1.3rem;
+    }
+    @media (max-width: 768px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .hours-grid {
+        grid-template-columns: 1fr;
+      }
+      .contact-form {
+        padding: 28px 20px;
+      }
+      .contact-info-card {
+        padding: 28px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-transition"></div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress"></div>
+
+  <!-- Loader -->
+  <div class="loader">
+    <div class="loader-spinner"></div>
+    <div class="loader-text">Authority</div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container-wide">
+      <a href="index.html" class="nav-logo">A<span>uthority</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="programs.html">Programs</a>
+        <a href="trainers.html">Trainers</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="transformations.html">Results</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="blog.html">Blog</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Join Now</a>
+      </div>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="programs.html">Programs</a>
+    <a href="trainers.html">Trainers</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="transformations.html">Results</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="blog.html">Blog</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="btn btn-primary">Join Now</a>
+  </div>
+
+  <!-- Page Hero -->
+  <section class="hero" style="min-height:45vh;">
+    <div class="hero-bg" style="background:#0A0A0A;"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content" style="text-align:center;">
+      <h1 class="hero-title" style="font-size:3rem;">Get In <span class="highlight">Touch</span></h1>
+      <p class="hero-subtitle" style="max-width:600px;margin:0 auto;">Questions about membership, programs, or anything else? We'd love to hear from you.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Left Column — Contact Form -->
+        <div class="contact-form reveal">
+          <form action="#" method="POST">
+            <div class="contact-form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required>
+            </div>
+            <div class="contact-form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="contact-form-group">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210">
+            </div>
+            <div class="contact-form-group">
+              <label for="interest">Interest</label>
+              <select id="interest" name="interest">
+                <option value="general">General Inquiry</option>
+                <option value="membership">Membership</option>
+                <option value="personal-training">Personal Training</option>
+                <option value="nutrition">Nutrition Coaching</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="contact-form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Tell us what you're looking for..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+
+        <!-- Right Column -->
+        <div>
+          <!-- Contact Info Card -->
+          <div class="contact-info-card reveal">
+            <div class="contact-info-item">
+              <i class="fas fa-location-dot"></i>
+              <div>
+                <h4>Location</h4>
+                <p>42 Fitness Avenue, Koregaon Park, Pune, Maharashtra 411001</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h4>Phone</h4>
+                <p>+91 98765 43210</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>Email</h4>
+                <p>info@authoritygym.com</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <i class="fas fa-clock"></i>
+              <div>
+                <h4>Hours</h4>
+                <p>Mon-Fri: 5AM-11PM, Sat: 6AM-10PM, Sun: 7AM-8PM</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Working Hours Grid -->
+          <div class="hours-grid reveal">
+            <div class="hours-item">
+              <h4>Mon - Fri</h4>
+              <p>5:00 AM — 11:00 PM</p>
+            </div>
+            <div class="hours-item">
+              <h4>Saturday</h4>
+              <p>6:00 AM — 10:00 PM</p>
+            </div>
+            <div class="hours-item">
+              <h4>Sunday</h4>
+              <p>7:00 AM — 8:00 PM</p>
+            </div>
+          </div>
+
+          <!-- Map -->
+          <iframe class="contact-map reveal" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3782.265!2d73.8954!3d18.5362!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTjCsDMyJzEwLjMiTiA3M8KwNTMnNDMuNCJF!5e0!3m2!1sen!2sin!4v1234567890" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Links Section -->
+  <section class="section bg-secondary">
+    <div class="container">
+      <div class="social-links-section">
+        <h3>Follow Us</h3>
+        <div class="social-links-grid">
+          <a href="#" class="social-link"><i class="fab fa-instagram"></i> Instagram</a>
+          <a href="#" class="social-link"><i class="fab fa-facebook-f"></i> Facebook</a>
+          <a href="#" class="social-link"><i class="fab fa-youtube"></i> YouTube</a>
+          <a href="#" class="social-link"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <h2 class="cta-title">Ready to <span class="text-gold">Transform</span>?</h2>
+      <p class="cta-text">Your first session is on us. Walk in, experience Authority, and decide if you're ready to level up.</p>
+      <div class="hero-buttons">
+        <a href="pricing.html" class="btn btn-primary btn-lg">View Plans</a>
+        <a href="reviews.html" class="btn btn-secondary btn-lg">Read Reviews</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container-wide">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">A<span>uthority</span></div>
+          <p class="footer-tagline">The gold standard in fitness excellence. Where elite coaching meets world-class facilities.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="trainers.html">Trainers</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">More</h4>
+          <ul class="footer-links">
+            <li><a href="transformations.html">Transformations</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <div class="footer-contact-item">
+            <i class="fas fa-location-dot"></i>
+            <span>42 Fitness Avenue, Koregaon Park, Pune</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone"></i>
+            <span>+91 98765 43210</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>info@authoritygym.com</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 Authority Gym. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <div class="whatsapp-float">
+    <a href="https://wa.me/919876543210?text=Hi!%20I'm%20interested%20in%20joining%20Authority%20Gym." class="whatsapp-btn" target="_blank">
+      <div class="whatsapp-pulse"></div>
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- Back to Top -->
+  <button class="back-to-top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/phase2.js"></script>
+  <script src="assets/js/script.js"></script>
+
+<script>
+// DEMO MODE - Static hosting, no backend
+// Forms show success message locally instead of hitting dead API
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('form').forEach(function(form) {
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      var btn = form.querySelector('button[type="submit"], input[type="submit"]');
+      if (btn) { btn.disabled = true; btn.textContent = 'Sending...'; }
+      setTimeout(function() {
+        var msg = document.createElement('div');
+        msg.style.cssText = 'position:fixed;bottom:30px;right:30px;background:#22c55e;color:white;padding:16px 24px;border-radius:8px;font-weight:600;z-index:99999;box-shadow:0 4px 20px rgba(0,0,0,0.3);animation:fadeIn 0.3s;';
+        msg.textContent = '✓ Thank you! We will contact you soon.';
+        document.body.appendChild(msg);
+        setTimeout(function() { msg.remove(); }, 4000);
+        form.reset();
+        if (btn) { btn.disabled = false; btn.textContent = 'Send Message'; }
+      }, 800);
+    });
+  });
+});
+</script>
+<style>
+@keyframes fadeIn { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+</style>
+
+</body>
+</html>

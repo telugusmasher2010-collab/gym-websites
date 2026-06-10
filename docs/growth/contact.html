@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Growth</title>
+<meta name="description" content="Get in touch with Growth Gym">
+<meta property="og:title" content="Contact | Growth">
+<meta property="og:description" content="Get in touch with Growth Gym">
+<meta property="og:type" content="website">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+  <div class="page-transition"></div>
+<div class="scroll-progress"></div>
+<div class="loader">
+  <div class="loader-spinner"></div>
+  <div class="loader-text">Growth</div>
+</div>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">Growth</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="programs.html">Programs</a></li>
+      <li><a href="trainers.html">Trainers</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="transformations.html">Results</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="contact.html" class="btn btn-primary btn-sm">Join Now</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-nav">
+  <ul class="mobile-nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="programs.html">Programs</a></li>
+    <li><a href="trainers.html">Trainers</a></li>
+    <li><a href="pricing.html">Pricing</a></li>
+    <li><a href="transformations.html">Results</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="contact.html" class="btn btn-primary">Join Now</a></li>
+  </ul>
+</div>
+
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content">
+      <h1>Contact Us</h1>
+      <p>We'd love to hear from you</p>
+    </div>
+  </section>
+
+  <!-- Contact Grid -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid reveal">
+        <!-- LEFT: Contact Form -->
+        <div class="contact-form">
+          <h3 style="margin-bottom: 25px;">Send Us a Message</h3>
+          <form id="contact-form" data-api="/api/contact">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" required>
+              <span class="form-error">Please enter your name</span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required>
+              <span class="form-error">Please enter a valid email</span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+              <span class="form-error">Please enter a valid 10-digit number</span>
+            </div>
+            <div class="form-group">
+              <label for="interest">I'm Interested In</label>
+              <select id="interest" name="interest" required>
+                <option value="">Select an option</option>
+                <option value="General Inquiry">General Inquiry</option>
+                <option value="Membership">Membership</option>
+                <option value="Personal Training">Personal Training</option>
+                <option value="Group Classes">Group Classes</option>
+                <option value="Other">Other</option>
+              </select>
+              <span class="form-error">Please select an option</span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required></textarea>
+              <span class="form-error">Please enter your message</span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+            <div class="form-success">Thank you! We will contact you soon.</div>
+          </form>
+        </div>
+        <!-- RIGHT: Contact Info -->
+        <div class="contact-info">
+          <div class="contact-info-card">
+            <h3>Get In Touch</h3>
+            <div class="contact-info-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <p>45, MG Road, Koregaon Park, Pune, Maharashtra 411001</p>
+            </div>
+            <div class="contact-info-item">
+              <i class="fas fa-phone"></i>
+              <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+            </div>
+            <div class="contact-info-item">
+              <i class="fas fa-envelope"></i>
+              <p><a href="mailto:info@growthgym.in">info@growthgym.in</a></p>
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <h3>Operating Hours</h3>
+            <div class="hours-grid">
+              
+              <div class="hours-row">
+                <span>Monday - Friday</span>
+                <span>5:00 AM - 10:00 PM</span>
+              </div>
+              
+              <div class="hours-row">
+                <span>Saturday</span>
+                <span>6:00 AM - 8:00 PM</span>
+              </div>
+              
+              <div class="hours-row">
+                <span>Sunday</span>
+                <span>7:00 AM - 2:00 PM</span>
+              </div>
+              
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <h3>Find Us</h3>
+            <div class="map-container">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3782.265!2d73.8877!3d18.5362!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTjCsDMyJzEwLjMiTiA3M8KwNTMnMTUuNyJF!5e0!3m2!1sen!2sin!4v1234567890" allowfullscreen loading="lazy"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Links -->
+  <section class="section" style="background: var(--bg-secondary); padding: 40px 0;">
+    <div class="container" style="text-align: center;">
+      <h3 style="margin-bottom: 20px;">Follow Us</h3>
+      <div class="footer-social" style="justify-content: center;">
+        <a href="https://instagram.com/growthgym" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://facebook.com/growthgymofficial" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://youtube.com/growthgym" target="_blank"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Ready to Join?</h2>
+      <p>Start your fitness journey today with a free 3-day trial.</p>
+      <a href="pricing.html" class="btn btn-primary btn-lg">View Plans</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3 class="footer-logo">Growth</h3>
+        <p>Fresh energy. Real results. A fitness community that grows with you — every rep, every day.</p>
+        <div class="footer-social">
+          <a href="https://instagram.com/growthgym" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://facebook.com/growthgymofficial" target="_blank"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://youtube.com/growthgym" target="_blank"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="trainers.html">Trainers</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>More</h4>
+        <ul>
+          <li><a href="transformations.html">Results</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li><i class="fas fa-map-marker-alt"></i> 45, MG Road, Koregaon Park, Pune, Maharashtra 411001</li>
+          <li><i class="fas fa-phone"></i> <a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><i class="fas fa-envelope"></i> <a href="mailto:info@growthgym.in">info@growthgym.in</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Growth Gym. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/919876543210?text=Hi!%20I'm%20interested%20in%20joining%20Growth%20Gym." class="whatsapp-float" target="_blank">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<button class="back-to-top" aria-label="Back to top">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="js/config.js" defer></script>
+<script src="js/phase2.js" defer></script>
+<script src="js/script.js" defer></script>
+
+
+<script>
+// DEMO MODE - Static hosting, no backend
+// Forms show success message locally instead of hitting dead API
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('form').forEach(function(form) {
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      var btn = form.querySelector('button[type="submit"], input[type="submit"]');
+      if (btn) { btn.disabled = true; btn.textContent = 'Sending...'; }
+      setTimeout(function() {
+        var msg = document.createElement('div');
+        msg.style.cssText = 'position:fixed;bottom:30px;right:30px;background:#22c55e;color:white;padding:16px 24px;border-radius:8px;font-weight:600;z-index:99999;box-shadow:0 4px 20px rgba(0,0,0,0.3);animation:fadeIn 0.3s;';
+        msg.textContent = '✓ Thank you! We will contact you soon.';
+        document.body.appendChild(msg);
+        setTimeout(function() { msg.remove(); }, 4000);
+        form.reset();
+        if (btn) { btn.disabled = false; btn.textContent = 'Send Message'; }
+      }, 800);
+    });
+  });
+});
+</script>
+<style>
+@keyframes fadeIn { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+</style>
+
+</body>
+</html>
