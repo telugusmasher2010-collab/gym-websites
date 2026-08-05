@@ -1,3 +1,21 @@
-node_modules/
+# ─── Credentials & secrets: NEVER commit ───
 .env
-*.log
+.env.*
+config.json
+config*.json
+admin-config.json
+!config.example.json
+!admin-config.example.json
+
+# ─── Databases any depth ───
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# ─── Node ───
+node_modules/
+
+# ─── OS ───
+.DS_Store
+Thumbs.db

@@ -2,6 +2,7 @@ const express = require('express');
 const path = require('path');
 const fs = require('fs');
 const Database = require('better-sqlite3');
+const harden = require('../shared/harden');
 
 const adminConfigPath = path.join(__dirname, 'admin-config.json');
 let adminConfig = { admin: { name: '', email: '', password: '' } };
@@ -54,15 +55,13 @@ db.exec(`
   );
 `);
 
-app.use(express.json());
-app.use(express.urlencoded({ extended: true }));
+app.use(harden.helmet());
+app.use(harden.blockSensitive);
+app.use(express.json({ limit: '10kb' }));
+app.use(express.urlencoded({ extended: true, limit: '10kb' }));
 app.use(express.static(__dirname));
 
-app.get('*', (req, res) => {
-  res.sendFile(path.join(__dirname, 'index.html'));
-});
-
-app.post('/api/contact', (req, res) => {
+app.post('/api/contact', harden.adminLimiter, harden.validators.contact, harden.handleValidation, (req, res) => {
   try {
     const { name, email, phone, interest, message } = req.body;
     if (!name || !message) {
@@ -77,7 +76,7 @@ app.post('/api/contact', (req, res) => {
   }
 });
 
-app.post('/api/booking', (req, res) => {
+app.post('/api/booking', harden.adminLimiter, harden.validators.booking, harden.handleValidation, (req, res) => {
   try {
     const { name, email, phone, plan, preferred_time } = req.body;
     if (!name || !phone) {
@@ -92,7 +91,7 @@ app.post('/api/booking', (req, res) => {
   }
 });
 
-app.post('/api/lead', (req, res) => {
+app.post('/api/lead', harden.adminLimiter, harden.validators.lead, harden.handleValidation, (req, res) => {
   try {
     const { name, phone, email, goal, preference, source } = req.body;
     if (!name || !phone) {
@@ -111,24 +110,19 @@ app.get('/api/admin/status', (req, res) => {
   res.json({ setup: !!adminConfig.admin.email });
 });
 
-app.post('/api/admin/setup', (req, res) => {
+app.post('/api/admin/setup', async (req, res) => {
   const { name, email, password } = req.body;
   if (!name || !email || !password) {
     return res.status(400).json({ success: false, message: 'All fields required.' });
   }
-  adminConfig.admin = { name, email, password };
+  adminConfig.admin = { name, email, password: await harden.hashPassword(password) };
   fs.writeFileSync(adminConfigPath, JSON.stringify(adminConfig, null, 2));
   res.json({ success: true, message: 'Admin setup complete!' });
 });
 
-app.post('/api/admin/login', (req, res) => {
-  const { email, password } = req.body;
-  if (email === adminConfig.admin.email && password === adminConfig.admin.password) {
-    res.json({ success: true, name: adminConfig.admin.name });
-  } else {
-    res.status(401).json({ success: false, message: 'Invalid credentials.' });
-  }
-});
+app.post('/api/admin/login', harden.adminLimiter, harden.makeLoginHandler(() => adminConfig.admin));
+
+app.use('/api/admin', harden.requireAuth);
 
 app.get('/api/admin/contacts', (req, res) => {
   res.json(db.prepare('SELECT * FROM contacts ORDER BY created_at DESC').all());
@@ -170,6 +164,11 @@ app.delete('/api/admin/bookings/:id', (req, res) => {
 app.delete('/api/admin/leads/:id', (req, res) => {
   db.prepare('DELETE FROM leads WHERE id = ?').run(req.params.id);
   res.json({ success: true });
+});
+
+// SPA fallback — must come after all API routes.
+app.get('*', (req, res) => {
+  res.sendFile(path.join(__dirname, 'index.html'));
 });
 
 app.listen(PORT, () => {

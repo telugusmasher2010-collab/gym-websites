@@ -2,6 +2,8 @@ const express = require('express');
 const path = require('path');
 const fs = require('fs');
 
+const harden = require('../shared/harden');
+
 const app = express();
 const PORT = process.env.PORT || 3000;
 
@@ -65,7 +67,7 @@ if (isPostgres) {
       );
     `);
     console.log('PostgreSQL tables ready');
-  })();
+  })().catch((err) => console.error('Postgres init failed (server keeps running):', err.message));
 } else {
   const Database = require('better-sqlite3');
   const dbPath = path.join(__dirname, 'data', 'authority.db');
@@ -114,12 +116,14 @@ if (isPostgres) {
 }
 
 // ─── Middleware ───
-app.use(express.json());
-app.use(express.urlencoded({ extended: true }));
+app.use(harden.helmet());
+app.use(harden.blockSensitive);
+app.use(express.json({ limit: '10kb' }));
+app.use(express.urlencoded({ extended: true, limit: '10kb' }));
 app.use(express.static(__dirname));
 
 // ─── API: Contact ───
-app.post('/api/contact', async (req, res) => {
+app.post('/api/contact', harden.adminLimiter, harden.validators.contact, harden.handleValidation, async (req, res) => {
   try {
     const { name, email, phone, interest, message } = req.body;
     if (!name || !email || !message) {
@@ -137,7 +141,7 @@ app.post('/api/contact', async (req, res) => {
 });
 
 // ─── API: Newsletter ───
-app.post('/api/newsletter', async (req, res) => {
+app.post('/api/newsletter', harden.adminLimiter, harden.validators.newsletter, harden.handleValidation, async (req, res) => {
   try {
     const { email } = req.body;
     if (!email) return res.status(400).json({ success: false, message: 'Email is required.' });
@@ -150,7 +154,7 @@ app.post('/api/newsletter', async (req, res) => {
 });
 
 // ─── API: Booking ───
-app.post('/api/booking', async (req, res) => {
+app.post('/api/booking', harden.adminLimiter, harden.validators.booking, harden.handleValidation, async (req, res) => {
   try {
     const { name, email, phone, plan, preferred_time } = req.body;
     if (!name || !email) return res.status(400).json({ success: false, message: 'Name and email are required.' });
@@ -171,7 +175,7 @@ app.get('/api/admin/status', (req, res) => {
 });
 
 // ─── Admin: Setup (only for local — on Render use env vars) ───
-app.post('/api/admin/setup', (req, res) => {
+app.post('/api/admin/setup', async (req, res) => {
   if (process.env.ADMIN_EMAIL) {
     return res.status(400).json({ success: false, message: 'Admin is configured via environment variables.' });
   }
@@ -179,20 +183,15 @@ app.post('/api/admin/setup', (req, res) => {
   if (!name || !email || !password) {
     return res.status(400).json({ success: false, message: 'All fields required.' });
   }
-  config.admin = { name, email, password };
+  config.admin = { name, email, password: await harden.hashPassword(password) };
   fs.writeFileSync(configPath, JSON.stringify({ admin: config.admin }, null, 2));
   res.json({ success: true, message: 'Admin setup complete!' });
 });
 
 // ─── Admin: Login ───
-app.post('/api/admin/login', (req, res) => {
-  const { email, password } = req.body;
-  if (email === config.admin.email && password === config.admin.password) {
-    res.json({ success: true, name: config.admin.name });
-  } else {
-    res.status(401).json({ success: false, message: 'Invalid credentials.' });
-  }
-});
+app.post('/api/admin/login', harden.adminLimiter, harden.makeLoginHandler(() => config.admin));
+
+app.use('/api/admin', harden.requireAuth);
 
 // ─── Admin: Get Data ───
 app.get('/api/admin/contacts', async (req, res) => {

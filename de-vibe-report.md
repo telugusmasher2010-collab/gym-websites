@@ -1,0 +1,6 @@
+# Authority Gym — Homepage Redesign Rationale
+
+- **Fonts** — Playfair Display (serif display) for all headings + Ampersand/italic accents; Inter (sans-serif) for body/UI. Loaded via Google Fonts CDN; no system fonts. Gives a bespoke editorial-luxury feel rather than a template look.
+- **Colour palette** — deep luxury charcoal scale as base (`#0a0a0a` → `#1d1a12`), warm off-white ink `#f4efdf`, metallic gold accent `#C9A227` with highlight `#e8c456` and deep `#967a16` for gradient range; hairline gold borders at ~16% opacity. Understated, not neon.
+- **Signature depth techniques** — ① sticky glassmorphic nav (backdrop blur + translucent bg + gold hairline on scroll); ② layered hero: SVG backdrop + multi-stop gradient overlay + radial gold glow + animated line-mask headline (rising text reveal); ③ scroll-reveal via IntersectionObserver (translateY + opacity, staggered delays); ④ hover micro-interactions across cards/buttons/gallery/trainer tiles (lift translateY, gold-border glow, image zoom, gradient-shadow), paused-on-hover testimonials marquee with edge fades.
+- **Tier narrative** — 3 membership tiers, flagship "Signature Elite" at ₹1,00,000/yr to anchor the premium positioning; form posts to `/api/contact` with a demo-mode toast fallback. British English copy throughout.
